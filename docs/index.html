@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VCP F&O live</title>
+<style>
+:root{--bg:#07080b;--card:#11141a;--line:#232833;--tx:#e8eaf0;--mu:#8b93a3;--up:#22c58b;--dn:#ef4f5f;--ac:#ff4a3d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 500px at 50% -200px,#2a0c0c 0%,var(--bg) 60%);color:var(--tx);font:14px system-ui,Segoe UI,Roboto,sans-serif}
+header{padding:18px 16px 6px;max-width:1200px;margin:auto}
+h1{margin:0;font-size:20px}h1 b{color:var(--ac)}
+.sub{color:var(--mu);font-size:12px;margin-top:4px}
+.bar{max-width:1200px;margin:10px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);padding:7px 12px;border-radius:20px;cursor:pointer;font-size:13px}
+.chip.on{border-color:var(--ac);box-shadow:0 0 12px #ff4a3d55}
+input{background:var(--card);border:1px solid var(--line);color:var(--tx);padding:7px 12px;border-radius:20px;width:150px}
+.warn{max-width:1200px;margin:6px auto;padding:8px 16px;color:#f0b35a;font-size:12px}
+.grid{max-width:1200px;margin:auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.sym{font-weight:700;font-size:15px}.tf{color:var(--mu);font-size:12px;margin-left:6px}
+.px{font-size:13px}.up{color:var(--up)}.dn{color:var(--dn)}
+canvas{width:100%;height:130px;display:block;margin:6px 0;background:#0c0e13;border-radius:8px}
+.meta{color:var(--mu);font-size:11.5px;line-height:1.5}
+.empty{max-width:1200px;margin:30px auto;padding:0 16px;color:var(--mu)}
+</style></head><body>
+<header><h1>VCP <b>F&amp;O</b> · 5m / 15m / 60m</h1>
+<div class="sub" id="sub">Loading…</div></header>
+<div class="bar" id="bar"></div>
+<div class="warn" id="warn"></div>
+<div class="grid" id="grid"></div>
+<script>
+let DATA=null,side='long',tf='all',q='';
+const $=id=>document.getElementById(id);
+function chip(label,on,fn){const b=document.createElement('button');b.className='chip'+(on?' on':'');b.textContent=label;b.onclick=fn;return b}
+function bar(){const b=$('bar');b.innerHTML='';
+ [['Long','long'],['Short (untested)','short']].forEach(([l,v])=>b.append(chip(l,side===v,()=>{side=v;bar();draw()})));
+ [['All','all'],['5m','5'],['15m','15'],['60m','60']].forEach(([l,v])=>b.append(chip(l,tf===v,()=>{tf=v;bar();draw()})));
+ const i=document.createElement('input');i.placeholder='search stock';i.value=q;i.oninput=e=>{q=e.target.value.toUpperCase();draw()};b.append(i)}
+function candles(cv,r){
+ const dpr=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;
+ const g=cv.getContext('2d');g.scale(dpr,dpr);
+ const C=r.c,n=C.length;let lo=Math.min(...C.map(x=>x[2]),r.bot),hi=Math.max(...C.map(x=>x[1]),r.top);
+ const pad=(hi-lo)*.06;lo-=pad;hi+=pad;const Y=p=>h-(p-lo)/(hi-lo)*h,bw=w/n;
+ // base box
+ const x0=(n-r.W)*bw;g.fillStyle='rgba(255,74,61,.10)';g.fillRect(x0,Y(r.top),w-x0,Y(r.bot)-Y(r.top));
+ g.strokeStyle='rgba(255,74,61,.7)';g.setLineDash([4,3]);g.beginPath();g.moveTo(x0,Y(r.top));g.lineTo(w,Y(r.top));g.stroke();g.setLineDash([]);
+ C.forEach((k,i)=>{const [o,H,L,c]=k,x=i*bw+bw/2,up=c>=o;g.strokeStyle=g.fillStyle=up?'#22c58b':'#ef4f5f';
+  g.beginPath();g.moveTo(x,Y(H));g.lineTo(x,Y(L));g.stroke();const t=Y(Math.max(o,c)),bt=Math.max(1,Math.abs(Y(o)-Y(c)));g.fillRect(x-bw*.32,t,bw*.64,bt)})}
+function draw(){const g=$('grid');g.innerHTML='';
+ const L=DATA.setups.filter(r=>r.side===side&&(tf==='all'||r.tf===tf)&&(!q||r.sym.includes(q)));
+ $('warn').textContent=side==='short'?'Short side is a mirror of the long rule and has NOT been tested. Treat it as a watchlist only.':'';
+ if(!L.length){g.innerHTML='<div class="empty">No setups match right now.</div>';return}
+ L.forEach(r=>{const d=document.createElement('div');d.className='card';
+  const ch=r.chg==null?'':`<span class="${r.chg>=0?'up':'dn'}">${r.chg>0?'+':''}${r.chg}%</span>`;
+  d.innerHTML=`<div class="top"><div><span class="sym">${r.sym}</span><span class="tf">${r.tf}m</span></div><div class="px">₹${r.last} ${ch}</div></div><canvas></canvas>
+  <div class="meta">Base ${r.W} bars · range ${r.range}% · prior move ${r.rise}%<br>Pullbacks ${r.pbs.join('% → ')}% · volume ${r.vr}× · ${r.dist}% from base ${side==='long'?'high':'low'}</div>`;
+  g.append(d);candles(d.querySelector('canvas'),r)})}
+fetch('vcp_now.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;
+ $('sub').textContent=`Updated ${d.updated} · last candle ${d.last_candle} · ${d.stocks} F&O stocks scanned · refreshes about every 30 min in market hours`;bar();draw()})
+ .catch(()=>$('sub').textContent='Could not load vcp_now.json');
+addEventListener('resize',()=>DATA&&draw());
+</script></body></html>
