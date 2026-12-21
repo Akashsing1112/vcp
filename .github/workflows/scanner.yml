@@ -27,7 +27,7 @@ jobs:
       - run: pip install requests
       - name: Unpack uploaded zip (only if it is there)
         run: |
-          if [ -f Scanner_Phase1.zip ]; then unzip -o -q Scanner_Phase1.zip -x '.github/*' && git rm -q Scanner_Phase1.zip && echo "unpacked"; fi
+          for z in Scanner_Phase1*.zip; do [ -f "$z" ] || continue; unzip -o -q "$z" -x '.github/*' && git rm -q "$z" && echo "unpacked $z"; done
       - name: Evening scan (F&O daily, sectors, log, IPO)
         if: github.event.schedule == '15 11 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.job == 'evening')
         env:
