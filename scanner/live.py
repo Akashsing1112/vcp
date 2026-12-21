@@ -23,20 +23,50 @@ def evaluate(f, bars, light):
     if live["above_pdh"]: s += WEIGHTS["pdh"]
     stop = day_low; risk_pct = (px - stop) / px * 100 if px > stop else 0
     warn = warnings(ff, live)
-    if light["color"] == "red": st = "WATCH"; why = "Market light red"
+    fail = gates_failed(ff)
+    if light["color"] == "red" and s >= 60: st = "WATCH"; why = "Market light red"
     elif s >= 60 and live["above_pdh"] and live["vwap_pct"] <= 1 and 0.4 <= risk_pct <= 4 and (s >= 75 or light["color"] == "green"):
         st = "READY"; why = "All checks pass"
     elif s >= 60:
         st = "WAIT"
         why = ("Wait for previous day high" if not live["above_pdh"] else "Chasing - wait for pullback to VWAP" if live["vwap_pct"] > 1
                else "Stop too wide (over 4%)" if risk_pct > 4 else "Stop too tight" if risk_pct < 0.4 else "Score 60-74 needs a green market")
-    elif s >= 40: st = "WATCH"; why = "Score 40-59"
+    elif s >= 45: st = "WATCH"; why = "Score 45-59"
     else: st = "-"; why = ""
     r = px - stop
-    live.update(score=s, parts=parts, status=st, why=why, warn=warn, stop=round(stop, 2), risk_pct=round(risk_pct, 2),
+    live.update(score=s, parts=parts, fail=fail, status=st, why=why, warn=warn, stop=round(stop, 2), risk_pct=round(risk_pct, 2),
                 t2=round(px + 2 * r, 2) if r > 0 else None, avwap_pct=ff["avwap_pct"],
                 lot_risk=round(f["lot"] * r) if f.get("lot") and r > 0 else None)
     return live
+
+def evaluate_short(f, bars, light):
+    """Mirror of the long rules for F&O shorts (futures / puts). NOT tested in our study."""
+    c = [x[4] for x in bars]; v = [x[5] for x in bars]
+    tp = [(x[2] + x[3] + x[4]) / 3 for x in bars]
+    vw = sum(tp[i] * v[i] for i in range(len(bars))) / max(1, sum(v))
+    px = c[-1]; day_high = max(x[2] for x in bars)
+    avp = (px / f["avwap"] - 1) * 100 if f.get("avwap") else None
+    ff = dict(f, avwap_pct=None if avp is None else round(avp, 1))
+    s, parts = base_score_short(ff)
+    below = px < f["pdl"]; parts["pdl"] = below
+    if below: s += 15
+    vwp = (px / vw - 1) * 100
+    stop = day_high; risk_pct = (stop - px) / px * 100 if stop > px else 0
+    fail = gates_failed_short(ff)
+    if s >= 60 and below and -1 <= vwp <= 0 and 0.4 <= risk_pct <= 4 and (s >= 75 or light["color"] != "green"):
+        st, why = "READY", "All short checks pass (untested rules)"
+    elif s >= 60:
+        st = "WAIT"
+        why = ("Wait for break below previous day low" if not below else "Chasing - more than 1% below VWAP" if vwp < -1
+               else "Above VWAP" if vwp > 0 else "Stop too wide (over 4%)" if risk_pct > 4 else "Stop too tight" if risk_pct < 0.4
+               else "Score 60-74 short needs a non-green market")
+    elif s >= 45: st, why = "WATCH", "Score 45-59"
+    else: st, why = "-", ""
+    r = stop - px
+    return dict(px=round(px, 2), chg=round((px / f["close"] - 1) * 100, 2), vwap=round(vw, 2), vwap_pct=round(vwp, 2),
+                below_pdl=below, pdl_pct=round((px / f["pdl"] - 1) * 100, 2), score=s, parts=parts, fail=fail, status=st, why=why,
+                stop=round(stop, 2), risk_pct=round(risk_pct, 2), t2=round(px - 2 * r, 2) if r > 0 else None, avwap_pct=ff["avwap_pct"],
+                lot_risk=round(f["lot"] * r) if f.get("lot") and r > 0 else None)
 
 def main():
     test = "--test" in sys.argv
@@ -69,22 +99,25 @@ def main():
                 if not m5[s]: m5.pop(s)
         if len(m5) < 100:
             status(False, f"Only {len(m5)} stocks had today's candles - page not updated.", "live"); return
-    L = {}
+    L, LS = {}, {}
     for s, bars in m5.items():
-        if s in F and bars: L[s] = evaluate(F[s], bars, light)
+        if s in F and bars:
+            L[s] = evaluate(F[s], bars, light); LS[s] = evaluate_short(F[s], bars, light)
     # paper-trade log: first READY per stock per day
     log = load("log.json", []) or []
     today = now_ist().date().isoformat(); hhmm = now_ist().strftime("%H:%M")
-    have = {(t["sym"], t["date"]) for t in log}
-    for s, l in L.items():
-        if l["status"] == "READY" and (s, today) not in have:
-            log.append(dict(sym=s, date=today, time=hhmm, entry=l["px"], stop=l["stop"], risk_pct=l["risk_pct"], score=l["score"],
-                            light=light["color"], sec=F[s].get("sec")))
-    keep = {s for s, l in L.items() if l["score"] >= 40}
-    out = dict(date=today, time=now_ist().strftime("%Y-%m-%d %H:%M IST"), live=L,
+    have = {(t["sym"], t["date"], t.get("side", "long")) for t in log}
+    for side, LL in (("long", L), ("short", LS)):
+        for s, l in LL.items():
+            if l["status"] == "READY" and (s, today, side) not in have:
+                log.append(dict(sym=s, side=side, date=today, time=hhmm, entry=l["px"], stop=l["stop"], risk_pct=l["risk_pct"], score=l["score"],
+                                light=light["color"], sec=F[s].get("sec"), study5=not l["fail"]))
+    keep = {s for s in L if L[s]["score"] >= 45 or LS[s]["score"] >= 45 or not L[s]["fail"] or not LS[s]["fail"]}
+    out = dict(date=today, time=now_ist().strftime("%Y-%m-%d %H:%M IST"), live=L, live_s=LS,
                m5={s: [[b[0], round(b[1], 2), round(b[2], 2), round(b[3], 2), round(b[4], 2), b[5]] for b in m5[s]] for s in keep})
     save("live.json", out); save("log.json", log)
     n = {k: sum(1 for l in L.values() if l["status"] == k) for k in ("READY", "WAIT", "WATCH")}
+    n["READY short"] = sum(1 for l in LS.values() if l["status"] == "READY")
     status(True, f"Live scan OK at {hhmm}: {n['READY']} ready, {n['WAIT']} wait, {n['WATCH']} watch", "live")
     print("live ok", n)
 

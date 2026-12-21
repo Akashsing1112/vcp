@@ -77,8 +77,8 @@ def ipo_features(b, issue, nifty_c):
                tight=15 if tight else 0, rs=10 if rs and rs > 0 else 0, liquid=5 if turnover >= 10 else 0)
     f["score"] = sum(pts.values()); f["parts"] = {k: bool(v) for k, v in pts.items()}
     if breakout and f["score"] >= 60: f["status"] = "BREAKOUT"
-    elif f["from_plh"] >= -5 and base_days >= 10 and f["score"] >= 60: f["status"] = "NEAR PIVOT"
-    elif f["score"] >= 45: f["status"] = "BUILDING"
+    elif f["from_plh"] >= -5 and base_days >= 10 and tight and f["score"] >= 70: f["status"] = "NEAR PIVOT"
+    elif f["score"] >= 60 and base_days >= 10: f["status"] = "BUILDING"
     else: f["status"] = "WEAK"
     w = []
     if issue and last < issue: w.append("Below issue price")
@@ -104,7 +104,8 @@ def main():
         except Exception as e:
             print("NSE issues not reachable from here:", str(e)[:120])
     cutoff = (now_ist().date() - dt.timedelta(days=730)).isoformat()
-    main_board = [p for p in lists["past"] if p.get("seg") == "Mainboard" and (p.get("list") or "") >= cutoff and p["s"]]
+    main_board = [p for p in lists["past"] if p.get("seg") == "Mainboard" and (p.get("list") or "") >= cutoff and p["s"]
+                  and not p["s"][0].isdigit() and "#" not in str(p.get("band", ""))]
     stocks, charts = {}, {}
     daily = load("daily.json", {}) or {}
     nifty_c = (load("nifty_close.json", None) or [])

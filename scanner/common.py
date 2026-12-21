@@ -53,11 +53,21 @@ class Dhan:
         c_ex = col("EXM_EXCH_ID", "EXCH_ID"); c_id = col("SECURITY_ID"); c_sym = col("TRADING_SYMBOL")
         c_inst = col("INSTRUMENT_NAME"); c_ser = col("SERIES"); c_lot = col("LOT_UNITS", "LOT")
         c_und = col("UNDERLYING_SYMBOL"); c_exp = col("EXPIRY_DATE")
-        eq, idx, lot = {}, {}, {}
+        eq, idx, lot, opt = {}, {}, {}, {}
+        c_strike = col("STRIKE_PRICE", "STRIKE"); c_otype = col("OPTION_TYPE")
         for r in rows:
             if r.get(c_ex) != "NSE": continue
             inst = (r.get(c_inst) or "").upper()
             if inst == "INDEX": idx[r[c_sym].upper()] = r[c_id]; continue
+            if inst == "OPTSTK":
+                u = (r.get(c_und) or r[c_sym].split("-")[0]).upper(); e = (r.get(c_exp) or "")[:10]
+                try: k = float(r.get(c_strike) or 0)
+                except ValueError: k = 0
+                if k and e:
+                    cur = opt.get(u)
+                    if cur is None or e < cur[0]: opt[u] = [e, {k}]
+                    elif e == cur[0]: cur[1].add(k)
+                continue
             if inst == "FUTSTK":
                 u = (r.get(c_und) or r[c_sym].split("-")[0]).upper(); e = r.get(c_exp) or ""
                 try: n = int(float(r.get(c_lot) or 0))
@@ -67,6 +77,7 @@ class Dhan:
             if inst not in ("EQUITY", "EQ"): continue
             if c_ser and r.get(c_ser) not in ("EQ", "BE", ""): continue
             eq.setdefault(r[c_sym].upper(), r[c_id])
+        self.opt = {u: (e, sorted(ks)) for u, (e, ks) in opt.items()}
         return eq, idx, {k: v[1] for k, v in lot.items()}
 
     def post(self, url, body):
@@ -128,11 +139,56 @@ def base_score(f):
     add("liquid", f["turnover_cr"] >= 20)
     return s, parts
 
+GATES = [  # every one must pass to appear in the watchlist (all from the study data)
+    ("liquid", "Traded value under Rs 20 cr", lambda f: f["turnover_cr"] >= 20),
+    ("avwap", "Not 3-10% above buyers' price", lambda f: f["avwap_pct"] is not None and 3 <= f["avwap_pct"] <= 10),
+    ("stage2", "Not in a stage-2 uptrend", lambda f: f["stage2"]),
+    ("near_high", "More than 15% below 52-week high", lambda f: f["from_high"] >= -15),
+    ("rs", "Weaker than Nifty (60 days)", lambda f: f["rs60"] is not None and f["rs60"] > 0),
+]
+
+def gates_failed(f):
+    return [txt for k, txt, g in GATES if not g(f)]
+
+SHORT_GATES = [  # mirror of the long filters - NOT tested in our study (all 398 calls were longs)
+    ("liquid", "Traded value under Rs 20 cr", lambda f: f["turnover_cr"] >= 20),
+    ("avwap", "Not 3-10% below buyers' price", lambda f: f["avwap_pct"] is not None and -10 <= f["avwap_pct"] <= -3),
+    ("stage4", "Not in a stage-4 downtrend", lambda f: f["stage4"]),
+    ("near_low", "More than 15% above 52-week low", lambda f: f["from_low"] <= 15),
+    ("rs", "Stronger than Nifty (60 days)", lambda f: f["rs60"] is not None and f["rs60"] < 0),
+]
+def gates_failed_short(f):
+    return [txt for k, txt, g in SHORT_GATES if not g(f)]
+
+def base_score_short(f):
+    s = 0; parts = {}
+    def add(k, w, ok):
+        nonlocal s
+        parts[k] = bool(ok)
+        if ok: s += w
+    add("avwap", 25, f["avwap_pct"] is not None and -10 <= f["avwap_pct"] <= -3)
+    add("stage4", 10, f["stage4"])
+    add("rs", 10, f["rs60"] is not None and f["rs60"] < 0)
+    add("base", 10, f["base_len_low"] >= 30)
+    add("sector", 10, f["peers_down"] >= 2)
+    add("near_low", 10, f["from_low"] <= 15)
+    add("liquid", 5, f["turnover_cr"] >= 20)
+    return s, parts
+
+def option_name(sym, opt, price, side):
+    """Nearest-expiry ATM option in TradingCharts' search format, e.g. 'SBIN 29 DEC 1000 CALL'."""
+    if not opt or not price: return None
+    e, ks = opt
+    k = min(ks, key=lambda x: abs(x - price))
+    d = dt.date.fromisoformat(e)
+    kk = int(k) if float(k).is_integer() else k
+    return f"{sym} {d.day} {d.strftime('%b').upper()} {kk} {'CALL' if side == 'long' else 'PUT'}"
+
 def warnings(f, live=None):
     w = []
     if f["avwap_pct"] is not None and f["avwap_pct"] > 10: w.append("Stretched: over 10% above buyers' price")
     if -30 <= f["from_high"] < -15: w.append("Overhead supply: 15-30% below 52-week high")
-    if f["base_len"] < 10: w.append("Short base (under 10 days)")
+    if f["base_len"] < 10: w.append("Base under 10 days: new high made recently, little pause")
     if f["peers"] == 1: w.append("Only 1 sector peer moving")
     if live:
         if live.get("vwap_pct") is not None and live["vwap_pct"] > 1: w.append("Chasing: more than 1% above VWAP")
