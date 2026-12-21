@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner - Akash</title>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--line:#e6e6e3;--tx:#1d1d1b;--mut:#6b6b66;--acc:#2456d6;--g:#1f8a4c;--r:#c8372d;--y:#b7791f;--gbg:#e8f5ee;--rbg:#fbeaea;--ybg:#fdf3e1}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--tx);font-size:14px}
+.side{position:fixed;left:0;top:0;bottom:0;width:64px;background:var(--card);border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding-top:14px;gap:6px}
+.logo{font-weight:700;font-size:15px;color:var(--acc);margin-bottom:14px}
+.nav{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--mut);font-size:11px;text-align:center;line-height:1.1}
+.nav:hover{background:#f0f0ee}.nav.on{background:#eef2fd;color:var(--acc);font-weight:600}.nav.off{opacity:.35;cursor:default}
+.main{margin-left:64px;padding:14px 28px 60px}
+.top{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+#q{flex:1;max-width:620px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:var(--card)}
+.pill{padding:5px 10px;border-radius:20px;font-size:12px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.hello{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.hello h1{margin:0;font-size:22px}.sub{color:var(--mut);font-size:13px;margin-top:4px}
+h2{font-size:22px;margin:26px 0 4px}h3{font-size:17px;margin:20px 0 8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+ul.brief{margin:0;padding-left:0;list-style:none}ul.brief li{display:flex;gap:10px;margin:7px 0;line-height:1.45}
+.dot{width:8px;height:8px;border-radius:50%;margin-top:6px;flex:none}
+.idx .nm{color:var(--mut);font-size:13px}.idx .v{font-size:20px;font-weight:600;margin-top:4px;display:flex;justify-content:space-between;align-items:baseline}
+.ema{font-size:12px;margin-top:4px}.ema b{margin-right:8px}
+.up{color:var(--g)}.dn{color:var(--r)}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);cursor:pointer;white-space:nowrap}
+td{padding:8px 6px;border-bottom:1px solid #f0f0ee;vertical-align:top}tr.row:hover{background:#fafaf8;cursor:pointer}
+.st{padding:3px 8px;border-radius:6px;font-size:11px;font-weight:700}.READY,.BREAKOUT{background:var(--gbg);color:var(--g)}.WAIT,.NEAR{background:var(--ybg);color:var(--y)}
+.WATCH,.BUILDING{background:#eef2fd;color:var(--acc)}.WEAK{background:#f1f1ef;color:var(--mut)}
+.bar{height:6px;background:#eee;border-radius:3px;width:70px;display:inline-block;vertical-align:middle;margin-left:6px}.bar i{display:block;height:6px;border-radius:3px;background:var(--acc)}
+.w{display:inline-block;font-size:11px;color:var(--y);background:var(--ybg);border-radius:5px;padding:1px 6px;margin:1px 2px 1px 0}
+.chips span{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:20px;margin:0 6px 10px 0;cursor:pointer;background:var(--card);font-size:13px}.chips span.on{background:var(--tx);color:#fff;border-color:var(--tx)}
+.banner{padding:10px 14px;border-radius:10px;margin-bottom:14px;font-size:13px}
+.detail{position:fixed;right:0;top:0;bottom:0;width:min(760px,100%);background:var(--card);border-left:1px solid var(--line);box-shadow:-8px 0 30px rgba(0,0,0,.06);padding:18px 22px;overflow:auto;display:none;z-index:9}
+.detail .x{float:right;cursor:pointer;font-size:20px;color:var(--mut)}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:13px;margin:10px 0}.chk div:before{content:"\2717  ";color:var(--r)}.chk div.ok:before{content:"\2713  ";color:var(--g)}
+.secgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.sec{cursor:pointer}.sec:hover{border-color:#cfcfca}
+.kv{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:3px}.kv b{color:var(--tx);font-weight:600}
+.big{font-size:28px;font-weight:700}.muted{color:var(--mut)}.small{font-size:12px}
+.tbl{max-height:70vh;overflow:auto}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}.main{padding:12px}}
+</style>
+</head>
+<body>
+<div class="side">
+  <div class="logo">AK</div>
+  <div class="nav on" data-p="home" title="Overview">Home</div>
+  <div class="nav" data-p="fno" title="F&O swing">F&amp;O</div>
+  <div class="nav" data-p="sec" title="Sectors">Sector</div>
+  <div class="nav" data-p="ipo" title="IPO bases and upcoming IPOs">IPO</div>
+  <div class="nav" data-p="log" title="Paper-trade log">Log</div>
+  <div class="nav off" title="Phase 2: small caps near 52-week high">Small<br>cap</div>
+  <div class="nav off" title="Phase 3: news layer">News</div>
+  <div class="nav off" title="Phase 4: turnaround watchlist">Turn</div>
+</div>
+<div class="main">
+  <div class="top"><input id="q" placeholder="Search a stock (symbol or name)..." autocomplete="off"><span id="lightpill" class="pill"></span></div>
+  <div id="banner"></div>
+  <div id="home"></div><div id="fno" hidden></div><div id="sec" hidden></div><div id="ipo" hidden></div><div id="log" hidden></div>
+</div>
+<div class="detail" id="det"></div>
+<script>
+const $=s=>document.querySelector(s), fmt=(v,d=1)=>v==null||isNaN(v)?'-':Number(v).toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const pc=v=>v==null?'-':`<span class="${v>=0?'up':'dn'}">${v>0?'+':''}${fmt(v)}%</span>`;
+const LC={green:['var(--gbg)','var(--g)'],yellow:['var(--ybg)','var(--y)'],red:['var(--rbg)','var(--r)']};
+let D,L={},C={},IP={},IC={},LOG=[],ST={},fFilter='ALL',sortK='score',sortD=-1;
+async function j(u){try{const r=await fetch(u+'?t='+Date.now());return r.ok?r.json():null}catch(e){return null}}
+async function boot(){
+  [D,L,C,IP,IC,LOG,ST]=await Promise.all(['s1/daily.json','s1/live.json','s1/charts.json','s1/ipo.json','s1/ipo_charts.json','s1/log.json','s1/status.json'].map(j));
+  if(!D){$('#home').innerHTML='<div class="card">No data yet. Run the "Scanner" workflow once (Actions tab, Run workflow, choose "evening").</div>';return}
+  L=L&&L.date===todayIST()?L:null; LOG=LOG||[]; IP=IP||{}; IC=IC||{}; C=C||{}; ST=ST||{};
+  const lc=LC[D.light.color]; $('#lightpill').style.cssText=`background:${lc[0]};color:${lc[1]}`; $('#lightpill').textContent='Market '+D.light.color.toUpperCase();
+  banner(); home(); fno(); sectors(); ipo(); logp();
+}
+function todayIST(){return new Date(Date.now()+330*60000).toISOString().slice(0,10)}
+function banner(){let h='';for(const[k,v] of Object.entries(ST)){if(!v.ok)h+=`<div class="banner" style="background:var(--rbg);color:var(--r)"><b>${k} scan failed (${v.time}):</b> ${v.msg}</div>`}
+ $('#banner').innerHTML=h}
+function rows(){return Object.values(D.stocks).map(f=>{const l=L&&L.live[f.sym];return Object.assign({},f,{L:l,score:l?l.score:f.score0,status:l?l.status:(f.score0+15>=60?'WATCH':'-'),px:l?l.px:f.close,chgx:l?l.chg:f.chg})})}
+function home(){
+  const h=new Date(Date.now()+330*60000).getUTCHours(), g=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+  const R=rows(), ready=R.filter(r=>r.status==='READY').sort((a,b)=>b.score-a.score), top=R.filter(r=>r.score>=60).sort((a,b)=>b.score-a.score).slice(0,8);
+  const lc=LC[D.light.color];
+  let x=`<div class="card hello"><div><h1>${g}, Akash</h1><div class="sub">Evening data as of ${D.asof} · ${L?'live scan '+L.time:'market closed / no live scan yet'}</div></div>
+  <div style="text-align:right"><span class="pill" style="background:${lc[0]};color:${lc[1]}">Market ${D.light.color.toUpperCase()}</span><div class="sub" style="max-width:380px">${D.light.text}</div></div></div>
+  <h2>Market overview</h2><div class="sub">${new Date(D.asof).toDateString()}</div>
+  <div class="grid2" style="margin-top:14px"><div><h3>Today in brief</h3><div class="card"><ul class="brief">${D.brief.map(b=>`<li><span class="dot" style="background:${b.c==='green'?'var(--g)':b.c==='red'?'var(--r)':b.c==='yellow'?'var(--y)':'#9a9a96'}"></span>${b.t}</li>`).join('')}</ul></div></div>
+  <div><h3>${ready.length?'Ready now':'Best F&O setups (score 60+)'}</h3><div class="card">${(ready.length?ready:top).map(r=>`<div class="kv" style="cursor:pointer;padding:5px 0;font-size:13px" onclick="openS('${r.sym}')"><span><b>${r.sym}</b> <span class="muted">${r.ind||''}</span></span><span><span class="st ${r.status}">${r.status}</span> &nbsp;${r.score} &nbsp;${pc(r.chgx)}</span></div>`).join('')||'<span class="muted">Nothing scores 60+ right now.</span>'}</div></div></div>
+  <h3>Indices</h3><div class="sub">Today's move · distance from the 52-week high · above (green) or below (red) the 50 and 200-day EMA</div><div class="cards" style="margin-top:10px">${D.cards.map(c=>`<div class="card idx"><div class="nm">${c.name}</div><div class="v">${fmt(c.last,2)} ${pc(c.chg)}</div>${spark(c.spark,c.chg>=0)}<div class="small muted">${c.name==='India VIX'?'Expected volatility':fmt(-c.from_high)+'% from high'}</div>${c.name==='India VIX'?'':`<div class="ema"><b class="${c.above50e?'up':'dn'}">50E</b><b class="${c.above200e?'up':'dn'}">200E</b></div>`}</div>`).join('')}</div>
+  <h3>F&amp;O breadth</h3><div class="cards">${breadth(R)}</div>
+  <h3>Sector strength (F&amp;O stocks, 20 days vs Nifty)</h3><div class="card">${D.sectors.map(s=>`<div class="kv" style="font-size:13px;padding:3px 0;cursor:pointer" onclick="show('sec');openSec('${s.name}')"><span style="width:220px">${s.name}</span><span style="flex:1;margin:0 12px"><span class="bar" style="width:100%;background:#f1f1ef"><i style="width:${Math.min(100,Math.abs(s.rs20||0)*6)}%;background:${(s.rs20||0)>=0?'var(--g)':'var(--r)'}"></i></span></span><b style="width:70px;text-align:right" class="${(s.rs20||0)>=0?'up':'dn'}">${s.rs20>0?'+':''}${fmt(s.rs20)}%</b></div>`).join('')}</div>`;
+  $('#home').innerHTML=x;
+}
+function breadth(R){const n=R.length,a=R.filter(r=>r.chgx>0).length,ab50=R.filter(r=>r.above50).length,ab200=R.filter(r=>r.above200).length,nh=R.filter(r=>r.from_high>=-5).length;
+ const box=(t,v,s)=>`<div class="card"><div class="muted small">${t}</div><div class="big">${v}</div><div class="small muted">${s}</div></div>`;
+ return box('Advancing',a,`of ${n} F&O stocks`)+box('Above 50-day average',Math.round(100*ab50/n)+'%',`${ab50} stocks`)+box('Above 200-day average',Math.round(100*ab200/n)+'%',`${ab200} stocks`)+box('Within 5% of 52-week high',nh,'stocks')}
+function spark(a,up){if(!a||a.length<2)return'';const mn=Math.min(...a),mx=Math.max(...a),w=160,h=34;const p=a.map((v,i)=>`${(i/(a.length-1)*w).toFixed(1)},${(h-(v-mn)/(mx-mn||1)*h).toFixed(1)}`).join(' ');
+ return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="height:34px;margin:6px 0"><polyline points="${p}" fill="none" stroke="${up?'#1f8a4c':'#c8372d'}" stroke-width="1.5"/></svg>`}
+function fno(){
+  const keys=[['sym','Stock'],['score','Score'],['status','Status'],['px','Price'],['pdh','vs prev day high'],['vwap','vs VWAP'],['avwap_pct',"vs buyers' price"],['from_high','From 52w high'],['rs60','RS 60d'],['stop','Stop / 2x'],['lot','Lot risk'],['w','Warnings']];
+  let R=rows().filter(r=>fFilter==='ALL'||(fFilter==='75'?r.score>=75:r.status===fFilter));
+  R.sort((a,b)=>{const va=a[sortK],vb=b[sortK];return (va>vb?1:va<vb?-1:0)*sortD});
+  const cnt=k=>rows().filter(r=>k==='75'?r.score>=75:r.status===k).length;
+  $('#fno').innerHTML=`<h2>F&amp;O swing</h2><div class="sub">${D.stocks?Object.keys(D.stocks).length:0} F&amp;O stocks · READY = score 60+, above previous day high, within 1% of VWAP, stop (today's low) 0.4-4% away · ${L?'live '+L.time:'evening data only - live columns fill in during market hours'}</div>
+  <div class="chips" style="margin-top:12px">${[['ALL','All'],['READY','Ready ('+cnt('READY')+')'],['WAIT','Wait ('+cnt('WAIT')+')'],['WATCH','Watch ('+cnt('WATCH')+')'],['75','Score 75+ ('+cnt('75')+')']].map(([k,t])=>`<span class="${fFilter===k?'on':''}" onclick="fFilter='${k}';fno()">${t}</span>`).join('')}</div>
+  <div class="card tbl"><table><thead><tr>${keys.map(([k,t])=>`<th onclick="sortK='${k}';sortD=-sortD;fno()">${t}</th>`).join('')}</tr></thead><tbody>${R.map(r=>{const l=r.L||{};return `<tr class="row" onclick="openS('${r.sym}')">
+   <td><b>${r.sym}</b><div class="small muted">${r.sec||''} › ${r.ind||''}</div></td><td>${r.score}<span class="bar"><i style="width:${r.score}%"></i></span></td>
+   <td><span class="st ${r.status}">${r.status}</span><div class="small muted">${l.why||''}</div></td><td>${fmt(r.px,2)}<div class="small">${pc(r.chgx)}</div></td>
+   <td>${l.pdh_pct!=null?pc(l.pdh_pct):'<span class="muted small">trigger '+fmt(r.pdh,2)+'</span>'}</td><td>${l.vwap_pct!=null?pc(l.vwap_pct):'-'}</td><td>${pc(l.avwap_pct!=null?l.avwap_pct:r.avwap_pct)}</td>
+   <td>${pc(r.from_high)}</td><td>${pc(r.rs60)}</td><td>${l.stop?fmt(l.stop,2)+'<div class="small muted">2x '+fmt(l.t2,2)+'</div>':'-'}</td>
+   <td>${l.lot_risk?'Rs '+fmt(l.lot_risk,0):r.lot?'lot '+r.lot:'-'}</td><td>${((l.warn)||r.warn||[]).map(w=>`<span class="w">${w}</span>`).join('')}</td></tr>`}).join('')}</tbody></table></div>`;
+}
+function sectors(){
+  $('#sec').innerHTML=`<h2>Sectors</h2><div class="sub">F&amp;O stocks grouped by sector › industry. Arrow = strength vs Nifty now compared with 5 sessions ago. Phase 2 adds all stocks.</div>
+  <div class="secgrid" style="margin-top:14px">${D.sectors.map(s=>{const t=s.rs20_prev==null?'':s.rs20>s.rs20_prev?'<span class="up">▲ turning up</span>':'<span class="dn">▼ losing strength</span>';
+   return `<div class="card sec" onclick="openSec('${s.name}')"><div class="kv" style="font-size:14px;color:var(--tx)"><b>${s.name}</b><span>${s.n} stocks</span></div>
+   <div class="kv">Strength vs Nifty 20d / 60d<b>${pc(s.rs20)} / ${pc(s.rs60)}</b></div><div class="kv">Above 50 / 200-day avg<b>${s.above50}% / ${s.above200}%</b></div>
+   <div class="kv">Within 15% of 52w high<b>${s.near_high}%</b></div><div class="kv">Breakouts this week<b>${s.breakouts}</b></div><div class="kv">Money flow (5d vs 50d)<b>${fmt(s.flow,2)}x</b></div><div class="kv">${t}<span></span></div></div>`}).join('')}</div><div id="secdet"></div>`;
+}
+function openSec(name){
+  const st=Object.values(D.stocks).filter(f=>f.sec===name), inds=[...new Set(st.map(f=>f.ind))];
+  const I=D.industries.filter(i=>inds.includes(i.name));
+  const R=rows().filter(r=>r.sec===name).sort((a,b)=>b.score-a.score);
+  $('#secdet').innerHTML=`<h3 style="margin-top:26px">${name}: industries</h3><div class="card"><table><thead><tr><th>Industry</th><th>Stocks</th><th>vs Nifty 20d</th><th>60d</th><th>Above 50d</th><th>Near high</th><th>Breakouts</th></tr></thead><tbody>${I.map(i=>`<tr><td><b>${i.name}</b></td><td>${i.n}</td><td>${pc(i.rs20)}</td><td>${pc(i.rs60)}</td><td>${i.above50}%</td><td>${i.near_high}%</td><td>${i.breakouts}</td></tr>`).join('')}</tbody></table></div>
+  <h3>${name}: stocks</h3><div class="card"><table><thead><tr><th>Stock</th><th>Industry</th><th>Score</th><th>Status</th><th>Price</th><th>From 52w high</th><th>RS 60d</th></tr></thead><tbody>${R.map(r=>`<tr class="row" onclick="openS('${r.sym}')"><td><b>${r.sym}</b></td><td>${r.ind}</td><td>${r.score}</td><td><span class="st ${r.status}">${r.status}</span></td><td>${fmt(r.px,2)} ${pc(r.chgx)}</td><td>${pc(r.from_high)}</td><td>${pc(r.rs60)}</td></tr>`).join('')}</tbody></table></div>`;
+  $('#secdet').scrollIntoView({behavior:'smooth'});
+}
+function ipo(){
+  const S=IP.stocks||[], td=todayIST(), all=[...(IP.cur||[]),...(IP.up||[])].filter(x=>!x.close||x.close>=td);
+  const cur=all.filter(x=>x.open&&x.open<=td), up=all.filter(x=>!x.open||x.open>td);
+  const tb=(a,t)=>`<h3>${t}</h3><div class="card">${a.length?`<table><thead><tr><th>Company</th><th>Symbol</th><th>Opens</th><th>Closes</th><th>Price band</th><th>Segment</th></tr></thead><tbody>${a.map(x=>`<tr><td><b>${x.n}</b></td><td>${x.s}</td><td>${x.open||'-'}</td><td>${x.close||'-'}</td><td>${x.band||'-'}</td><td>${x.seg||''}</td></tr>`).join('')}</tbody></table>`:'<span class="muted">None listed.</span>'}</div>`;
+  $('#ipo').innerHTML=`<h2>IPO</h2><div class="sub">Upcoming list source: ${IP.src||'-'} · IPO bases: ${S.length} mainboard IPOs from the last 2 years · score rules are my own (only 16 IPO calls in our study)</div>
+  ${tb(cur,'Open now')}${tb(up,'Upcoming')}
+  <h3>IPO bases</h3><div class="sub">BREAKOUT = new post-listing high on 1.5x volume · NEAR PIVOT = within 5% of post-listing high after a 10+ day base</div>
+  <div class="card tbl" style="margin-top:8px"><table><thead><tr><th>Stock</th><th>Score</th><th>Status</th><th>Listed</th><th>Price</th><th>vs issue</th><th>From post-listing high</th><th>Base days</th><th>Tightening</th><th>RS since listing</th><th>Warnings</th></tr></thead><tbody>${S.map(s=>`<tr class="row" onclick="openI('${s.sym}')">
+  <td><b>${s.sym}</b><div class="small muted">${s.name}</div></td><td>${s.score}<span class="bar"><i style="width:${s.score}%"></i></span></td><td><span class="st ${s.status.split(' ')[0]}">${s.status}</span></td><td>${s.listed}</td>
+  <td>${fmt(s.last,2)} ${pc(s.chg)}</td><td>${pc(s.vs_issue)}</td><td>${pc(s.from_plh)}</td><td>${s.base_days}</td><td>${s.tight?'Yes':'No'}</td><td>${pc(s.rs)}</td><td>${(s.warn||[]).map(w=>`<span class="w">${w}</span>`).join('')}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function logp(){
+  const s=(D.log||{}), a=s.all, b=s.bands||{};
+  const box=(t,x)=>`<div class="card"><div class="muted small">${t}</div>${x?`<div class="big">${x.won} <span class="small muted">of 100 won</span></div><div class="small">Cash: <b>${x.cash>=0?'+':''}Rs ${x.cash}</b> per Rs 1,000 risked · Futures: <b>${x.fut>=0?'+':''}Rs ${x.fut}</b> · ${x.n} closed trades</div>`:'<div class="muted">No closed trades yet</div>'}</div>`;
+  $('#log').innerHTML=`<h2>Paper-trade log</h2><div class="sub">Every READY signal is recorded automatically (entry = price at the scan, stop = day's low). The evening job closes it with the study exit: lock +1x at +2x, then close below 20 EMA, out after 5 days if it never reaches +1x. Costs: cash 0.65%, futures 0.20% of price. ${s.open||0} open.</div>
+  <div class="cards" style="margin-top:12px">${box('All closed trades',a)}${box('Score 75-100',b['75-100'])}${box('Score 60-74',b['60-74'])}</div>
+  <h3>Signals</h3><div class="card tbl"><table><thead><tr><th>Date</th><th>Time</th><th>Stock</th><th>Score</th><th>Light</th><th>Entry</th><th>Stop</th><th>Result</th><th>Exit</th></tr></thead><tbody>${LOG.slice().reverse().map(t=>`<tr><td>${t.date}</td><td>${t.time}</td><td><b>${t.sym}</b></td><td>${t.score}</td><td>${t.light}</td><td>${fmt(t.entry,2)}</td><td>${fmt(t.stop,2)}</td>
+  <td>${t.done?`<b class="${t.R>0?'up':'dn'}">${t.R>0?'+':''}Rs ${Math.round(t.R*1000-650/t.risk_pct)}</b> <span class="small muted">per 1,000</span>`:t.R_open!=null?`<span class="muted">open, ${t.R_open>0?'+':''}Rs ${Math.round(t.R_open*1000)}</span>`:'open'}</td><td class="small muted">${t.done?(t.exit_date||'')+' '+(t.why||''):''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function chart(el,bars,lines,isIntra){
+  if(!window.LightweightCharts){el.innerHTML='<span class="muted small">Chart library did not load.</span>';return}
+  const c=LightweightCharts.createChart(el,{height:300,layout:{background:{color:'#fff'},textColor:'#555'},grid:{vertLines:{color:'#f3f3f1'},horzLines:{color:'#f3f3f1'}},timeScale:{timeVisible:!!isIntra},rightPriceScale:{borderColor:'#e6e6e3'}});
+  const s=c.addCandlestickSeries({upColor:'#1f8a4c',downColor:'#c8372d',borderVisible:false,wickUpColor:'#1f8a4c',wickDownColor:'#c8372d'}); s.setData(bars);
+  (lines||[]).forEach(l=>{if(l.v)s.createPriceLine({price:l.v,color:l.c,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:l.t})});
+  if(isIntra&&isIntra.vwap){const v=c.addLineSeries({color:'#2456d6',lineWidth:1});v.setData(isIntra.vwap)}
+  c.timeScale().fitContent();
+}
+function openS(sym){
+  const f=D.stocks[sym]; if(!f)return; const l=L&&L.live[sym]; const p=Object.assign({},f.parts,l?l.parts:{});
+  const W=D.weights, names={avwap:"Price 3-10% above buyers' price",pdh:'Above previous day high',stage2:'Stage-2 trend',rs:'Stronger than Nifty (60d)',base:'Base 30+ days',sector:'2+ sector peers breaking out',near_high:'Within 15% of 52-week high',liquid:'Traded value Rs 20 cr+',news:'News boost (phase 3)'};
+  const d=$('#det'); d.style.display='block';
+  d.innerHTML=`<span class="x" onclick="$('#det').style.display='none'">×</span><h2 style="margin-top:0">${sym} <span class="small muted">${f.name||''}</span></h2>
+  <div class="sub">${f.sec||''} › ${f.ind||''} › ${f.bi||''}</div>
+  <div style="margin:12px 0"><span class="big">${l?l.score:f.score0}</span> <span class="muted">/ 100</span> &nbsp; <span class="st ${l?l.status:'WATCH'}">${l?l.status:'evening view'}</span> <span class="small muted">${l?l.why:'trigger: above previous day high '+fmt(f.pdh,2)}</span></div>
+  <div class="chk">${Object.keys(names).map(k=>`<div class="${p[k]?'ok':''}">${names[k]} <span class="muted small">(${W[k]})</span></div>`).join('')}</div>
+  ${l?`<div class="small">Entry now ${fmt(l.px,2)} · stop (day low) ${fmt(l.stop,2)} · risk ${fmt(l.risk_pct,2)}% · 2x target ${fmt(l.t2,2)} · ${l.lot_risk?'one lot risks Rs '+fmt(l.lot_risk,0):'lot size n/a'}</div>`:''}
+  <div>${((l&&l.warn)||f.warn||[]).map(w=>`<span class="w">${w}</span>`).join('')}</div>
+  <h3>Daily</h3><div class="small muted">Dashed lines: buyers' price (anchored VWAP from ${f.avwap_from}), previous day high, 52-week high</div><div id="cd"></div>
+  ${L&&L.m5[sym]?'<h3>Today 5-minute</h3><div class="small muted">Blue line: VWAP</div><div id="cm"></div>':''}`;
+  const c=C[sym]; if(c) chart($('#cd'),c.d.map((t,i)=>({time:t,open:c.o[i],high:c.h[i],low:c.l[i],close:c.c[i]})),[{v:f.avwap,c:'#2456d6',t:'buyers'},{v:f.pdh,c:'#b7791f',t:'PDH'},{v:f.h52,c:'#888',t:'52w high'}]);
+  if(L&&L.m5[sym]){const m=L.m5[sym];let pv=0,vv=0;const vw=m.map(b=>{pv+=(b[2]+b[3]+b[4])/3*b[5];vv+=b[5];return{time:b[0]+19800,value:pv/vv}});
+   chart($('#cm'),m.map(b=>({time:b[0]+19800,open:b[1],high:b[2],low:b[3],close:b[4]})),[{v:f.pdh,c:'#b7791f',t:'PDH'},{v:l&&l.stop,c:'#c8372d',t:'stop'}],{vwap:vw})}
+}
+function openI(sym){
+  const s=(IP.stocks||[]).find(x=>x.sym===sym); if(!s)return; const d=$('#det'); d.style.display='block';
+  const n={above_issue:'Above issue price',above_ldh:'Above listing-day high',near_high:'Within 10% of post-listing high',base:'Base 15+ days',tight:'Range getting tighter',rs:'Stronger than Nifty since listing',liquid:'Traded value Rs 10 cr+'};
+  d.innerHTML=`<span class="x" onclick="$('#det').style.display='none'">×</span><h2 style="margin-top:0">${sym} <span class="small muted">${s.name}</span></h2><div class="sub">Listed ${s.listed} · issue Rs ${s.issue||'-'} · ${s.sec||''} › ${s.ind||''}</div>
+  <div style="margin:12px 0"><span class="big">${s.score}</span> <span class="muted">/ 100</span> &nbsp;<span class="st ${s.status.split(' ')[0]}">${s.status}</span></div>
+  <div class="chk">${Object.keys(n).map(k=>`<div class="${s.parts[k]?'ok':''}">${n[k]}</div>`).join('')}</div><div class="small">Pivot (post-listing high) ${fmt(s.plh,2)} · base low ${fmt(s.base_low,2)} · listing-day high ${fmt(s.ldh,2)}</div>
+  <div>${(s.warn||[]).map(w=>`<span class="w">${w}</span>`).join('')}</div><h3>Daily since listing</h3><div id="cd"></div>`;
+  const c=IC[sym]; if(c) chart($('#cd'),c.d.map((t,i)=>({time:t,open:c.o[i],high:c.h[i],low:c.l[i],close:c.c[i]})),[{v:s.plh,c:'#b7791f',t:'pivot'},{v:s.issue,c:'#888',t:'issue'},{v:s.base_low,c:'#c8372d',t:'base low'}]);
+}
+function show(p){document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('on',n.dataset.p===p));['home','fno','sec','ipo','log'].forEach(x=>$('#'+x).hidden=x!==p);window.scrollTo(0,0)}
+document.querySelectorAll('.nav[data-p]').forEach(n=>n.onclick=()=>show(n.dataset.p));
+$('#q').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const q=e.target.value.trim().toUpperCase();if(!q)return;
+ const f=Object.values(D.stocks).find(s=>s.sym===q)||Object.values(D.stocks).find(s=>s.sym.startsWith(q)||(s.name||'').toUpperCase().includes(q));
+ if(f)return openS(f.sym);const i=(IP.stocks||[]).find(s=>s.sym===q||s.sym.startsWith(q)||s.name.toUpperCase().includes(q));if(i)return openI(i.sym);alert('Not found in F&O or IPO lists yet (phase 2 adds small caps).')});
+boot();
+</script>
+</body>
+</html>

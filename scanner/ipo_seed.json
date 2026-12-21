@@ -1,0 +1,2621 @@
+{
+"asof": "2026-12-16",
+"past": [
+{
+"s": "VERITASFIN",
+"n": "Veritas Finance Limited",
+"list": "2026-12-16",
+"issue": 351.0,
+"seg": "Mainboard"
+},
+{
+"s": "INCRDFIN",
+"n": "InCred Holdings Limited",
+"list": "2026-12-16",
+"issue": 130.0,
+"seg": "Mainboard"
+},
+{
+"s": "ACOL",
+"n": "Aditya Creative Ornaments Limited",
+"list": "2026-12-16",
+"issue": 106.0,
+"seg": "SME"
+},
+{
+"s": "MEHTAHITEC",
+"n": "Mehta Hitech Industries Limited",
+"list": "2026-12-15",
+"issue": 240.0,
+"seg": "Mainboard"
+},
+{
+"s": "MILEGEARS",
+"n": "Milestone Gears Limited",
+"list": "2026-12-15",
+"issue": 222.0,
+"seg": "Mainboard"
+},
+{
+"s": "GUJVICTORY",
+"n": "Gujarat Victory Forgings Limited",
+"list": "2026-12-14",
+"issue": 152.0,
+"seg": "Mainboard"
+},
+{
+"s": "YOGIRAJ",
+"n": "Yogiraj Powertech Limited",
+"list": "2026-12-14",
+"issue": 81.0,
+"seg": "SME"
+},
+{
+"s": "SFABTECH",
+"n": "Shreyas Fabtech Limited",
+"list": "2026-12-14",
+"issue": 70.0,
+"seg": "SME"
+},
+{
+"s": "INTEGRIS",
+"n": "Integris Medtech Limited",
+"list": "2026-12-11",
+"issue": 473.0,
+"seg": "Mainboard"
+},
+{
+"s": "TMCINDIA",
+"n": "TMC Transformers (India) Limited",
+"list": "2026-12-11",
+"issue": 642.0,
+"seg": "Mainboard"
+},
+{
+"s": "TRAVELPLUS",
+"n": "Travelstack Tech Limited",
+"list": "2026-12-11",
+"issue": 175.0,
+"seg": "Mainboard"
+},
+{
+"s": "SBTAPES",
+"n": "Shree Balajee Tapes and Packaging Limited",
+"list": "2026-12-11",
+"issue": 114.0,
+"seg": "SME"
+},
+{
+"s": "ENCUBE",
+"n": "Encube Ethicals Limited",
+"list": "2026-12-10",
+"issue": 657.0,
+"seg": "Mainboard"
+},
+{
+"s": "MONOMARK",
+"n": "Monomark Engineering (India) Limited",
+"list": "2026-12-09",
+"issue": 65.0,
+"seg": "Mainboard"
+},
+{
+"s": "SWARA",
+"n": "Swara Baby Products Limited",
+"list": "2026-12-09",
+"issue": 111.0,
+"seg": "Mainboard"
+},
+{
+"s": "MATANGI",
+"n": "Matangi Rubber Limited",
+"list": "2026-12-08",
+"issue": 172.0,
+"seg": "Mainboard"
+},
+{
+"s": "AJPACK",
+"n": "A J Packaging Limited",
+"list": "2026-12-08",
+"issue": 180.0,
+"seg": "SME"
+},
+{
+"s": "AIRPRO",
+"n": "Airpro Technology India Limited",
+"list": "2026-12-04",
+"issue": 99.0,
+"seg": "SME"
+},
+{
+"s": "FOODLINK",
+"n": "Foodlink F&B Holdings (India) Limited",
+"list": "2026-12-03",
+"issue": 191.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHREESIDHI",
+"n": "Shree Siddhivinayak Greentech Industries Limited",
+"list": "2026-12-02",
+"issue": 142.0,
+"seg": "SME"
+},
+{
+"s": "MAHACOAL",
+"n": "Mahanadi Coalfields Limited",
+"list": "2026-11-27",
+"issue": 136.0,
+"seg": "Mainboard"
+},
+{
+"s": "WATRANA",
+"n": "Watrana Rentals Limited",
+"list": "2026-11-27",
+"issue": 245.0,
+"seg": "SME"
+},
+{
+"s": "CRYSTALCP",
+"n": "Crystal Crop Protection Limited",
+"list": "2026-11-26",
+"issue": 272.0,
+"seg": "Mainboard"
+},
+{
+"s": "VPFL",
+"n": "Vedant Poly Fabs Limited",
+"list": "2026-11-09",
+"issue": 94.0,
+"seg": "SME"
+},
+{
+"s": "HGSINDIALT",
+"n": "HGS (India) Limited",
+"list": "2026-11-06",
+"issue": 120.0,
+"seg": "SME"
+},
+{
+"s": "MAXENGS",
+"n": "Maxwell Engineering Solutions Limited",
+"list": "2026-11-06",
+"issue": 158.0,
+"seg": "SME"
+},
+{
+"s": "BCSSL",
+"n": "Bombay Coated and Special Steels Limited",
+"list": "2026-11-05",
+"issue": 82.0,
+"seg": "Mainboard"
+},
+{
+"s": "MKJEWELS",
+"n": "M. K. Sons Fine Jewels Limited",
+"list": "2026-11-04",
+"issue": 162.0,
+"seg": "Mainboard"
+},
+{
+"s": "SFCTECH",
+"n": "SFC Environmental Technologies Limited",
+"list": "2026-11-03",
+"issue": 330.0,
+"seg": "Mainboard"
+},
+{
+"s": "BLSPOLY",
+"n": "BLS Polymers Limited",
+"list": "2026-11-03",
+"issue": 150.0,
+"seg": "Mainboard"
+},
+{
+"s": "EDELALTS",
+"n": "EAAA India Alternatives Limited",
+"list": "2026-11-02",
+"issue": 1665.0,
+"seg": "Mainboard"
+},
+{
+"s": "PARASHLTH",
+"n": "Paras Healthcare Limited",
+"list": "2026-10-28",
+"issue": 693.0,
+"seg": "Mainboard"
+},
+{
+"s": "JPL",
+"n": "Jio Platforms Limited",
+"list": "2026-10-28",
+"issue": 1119.0,
+"seg": "Mainboard"
+},
+{
+"s": "ZETWERK",
+"n": "Zetwerk Manufacturing Businesses Limited",
+"list": "2026-10-23",
+"issue": 151.0,
+"seg": "Mainboard"
+},
+{
+"s": "SMT",
+"n": "Sahajanand Medical Technologies Limited",
+"list": "2026-10-23",
+"issue": 344.0,
+"seg": "Mainboard"
+},
+{
+"s": "BONFIG",
+"n": "Bonfiglioli Transmissions Limited",
+"list": "2026-10-23",
+"issue": 586.0,
+"seg": "Mainboard"
+},
+{
+"s": "TONBO",
+"n": "Tonbo Imaging India Limited",
+"list": "2026-10-23",
+"issue": 700.0,
+"seg": "Mainboard"
+},
+{
+"s": "FUSIONCX",
+"n": "Fusion CX Limited",
+"list": "2026-10-22",
+"issue": 289.0,
+"seg": "Mainboard"
+},
+{
+"s": "RAVITA",
+"n": "Ravita Engineering Services Limited",
+"list": "2026-10-22",
+"issue": 112.0,
+"seg": "SME"
+},
+{
+"s": "HDFIRE",
+"n": "HD Fire Protect Limited",
+"list": "2026-10-21",
+"issue": 271.0,
+"seg": "Mainboard"
+},
+{
+"s": "LOANFRONT",
+"n": "Vaibhav Vyapaar Limited",
+"list": "2026-10-21",
+"issue": 54.0,
+"seg": "SME"
+},
+{
+"s": "RKFAL",
+"n": "R.K. Fashion Accessories Limited",
+"list": "2026-10-12",
+"issue": 82.0,
+"seg": "SME"
+},
+{
+"s": "NITYAS",
+"n": "Nityas Gems and Jewellery Limited",
+"list": "2026-10-08",
+"issue": 75.0,
+"seg": "Mainboard"
+},
+{
+"s": "VNL",
+"n": "Vishal Nirmiti Limited",
+"list": "2026-10-08",
+"issue": 220.0,
+"seg": "Mainboard"
+},
+{
+"s": "EVENTIONS",
+"n": "Eventions Limited",
+"list": "2026-10-08",
+"issue": 118.0,
+"seg": "SME"
+},
+{
+"s": "PAPADMALJI",
+"n": "Papadmalji Agro Foods Limited",
+"list": "2026-10-07",
+"issue": 72.0,
+"seg": "SME"
+},
+{
+"s": "SRIT",
+"n": "Srit India Limited",
+"list": "2026-10-06",
+"issue": 130.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHAHINVEST",
+"n": "Shah Investor's Home Limited",
+"list": "2026-10-06",
+"issue": 167.0,
+"seg": "Mainboard"
+},
+{
+"s": "GERMAN",
+"n": "German Green Steel and Power Limited",
+"list": "2026-10-05",
+"issue": 139.0,
+"seg": "Mainboard"
+},
+{
+"s": "ORIENTCABL",
+"n": "Orient Cables (India) Limited",
+"list": "2026-10-05",
+"issue": 272.0,
+"seg": "Mainboard"
+},
+{
+"s": "ACEVECTOR",
+"n": "AceVector Limited",
+"list": "2026-10-05",
+"issue": 32.0,
+"seg": "Mainboard"
+},
+{
+"s": "RUNWALENTR",
+"n": "Runwal Enterprises Limited",
+"list": "2026-10-05",
+"issue": 305.0,
+"seg": "Mainboard"
+},
+{
+"s": "BMISL",
+"n": "Bench Mark Infotech Services Limited",
+"list": "2026-10-05",
+"issue": 110.0,
+"seg": "SME"
+},
+{
+"s": "HIMALAYAN",
+"n": "Himalayan Solar Limited",
+"list": "2026-10-05",
+"issue": 103.0,
+"seg": "SME"
+},
+{
+"s": "MONEYVIEW",
+"n": "Moneyview Limited",
+"list": "2026-10-01",
+"issue": 34.0,
+"seg": "Mainboard"
+},
+{
+"s": "AONESTEELS",
+"n": "A-One Steels India Limited",
+"list": "2026-10-01",
+"issue": 405.0,
+"seg": "Mainboard"
+},
+{
+"s": "GREENASIA",
+"n": "Green Asia Impex Limited",
+"list": "2026-10-07",
+"issue": 89.0,
+"seg": "SME"
+},
+{
+"s": "ELEVATE",
+"n": "Elevate Campuses Limited",
+"list": "2026-09-30",
+"issue": 362.0,
+"seg": "Mainboard"
+},
+{
+"s": "ADROITIND",
+"n": "Adroit Industries (India) Limited",
+"list": "2026-09-30",
+"issue": 134.0,
+"seg": "Mainboard"
+},
+{
+"s": "ARMEE",
+"n": "ArMee Infotech Limited",
+"list": "2026-09-30",
+"issue": 375.0,
+"seg": "Mainboard"
+},
+{
+"s": "SWASTIKAIN",
+"n": "Swastika Infra Limited",
+"list": "2026-09-30",
+"issue": 185.0,
+"seg": "Mainboard"
+},
+{
+"s": "POOJALOGIS",
+"n": "Pooja Logistics Limited",
+"list": "2026-09-30",
+"issue": 115.0,
+"seg": "SME"
+},
+{
+"s": "COREIN",
+"n": "Coreintegra Consulting Services Limited",
+"list": "2026-09-30",
+"issue": 78.0,
+"seg": "SME"
+},
+{
+"s": "VARMORA",
+"n": "Varmora Granito Limited",
+"list": "2026-09-29",
+"issue": 148.0,
+"seg": "Mainboard"
+},
+{
+"s": "AXIOMGAS",
+"n": "Axiom Gas Engineering Limited",
+"list": "2026-09-25",
+"issue": 54.0,
+"seg": "SME"
+},
+{
+"s": "SONA",
+"n": "Sonaselection India Limited",
+"list": "2026-09-24",
+"issue": 99.0,
+"seg": "Mainboard"
+},
+{
+"s": "SPECTRAA",
+"n": "SpectraA Technology Solutions Limited",
+"list": "2026-09-24",
+"issue": 118.0,
+"seg": "SME"
+},
+{
+"s": "KHERIAAUTO",
+"n": "Kheria Autocomp Limited",
+"list": "2026-09-24",
+"issue": 101.0,
+"seg": "SME"
+},
+{
+"s": "HEROMOTORS",
+"n": "Hero Motors Limited",
+"list": "2026-09-23",
+"issue": 84.0,
+"seg": "Mainboard"
+},
+{
+"s": "SSRETAIL",
+"n": "SS Retail Limited",
+"list": "2026-09-23",
+"issue": 424.0,
+"seg": "Mainboard"
+},
+{
+"s": "JSIPL",
+"n": "Jindal Supreme (India) Limited",
+"list": "2026-09-23",
+"issue": 93.0,
+"seg": "Mainboard"
+},
+{
+"s": "MANIKA",
+"n": "Manika Plastech Limited",
+"list": "2026-09-21",
+"issue": 43.0,
+"seg": "Mainboard"
+},
+{
+"s": "VEEGALAND",
+"n": "Veegaland Developers Limited",
+"list": "2026-09-18",
+"issue": 140.0,
+"seg": "Mainboard"
+},
+{
+"s": "STEAMHOUSE",
+"n": "Steamhouse India Limited",
+"list": "2026-09-17",
+"issue": 81.0,
+"seg": "Mainboard"
+},
+{
+"s": "ARCIL",
+"n": "Asset Reconstruction Company (India) Limited",
+"list": "2026-09-17",
+"issue": 139.0,
+"seg": "Mainboard"
+},
+{
+"s": "RENTOMOJO",
+"n": "Rentomojo Limited",
+"list": "2026-09-17",
+"issue": 404.0,
+"seg": "Mainboard"
+},
+{
+"s": "LCCPROJECT",
+"n": "LCC Projects Limited",
+"list": "2026-09-17",
+"issue": 146.0,
+"seg": "Mainboard"
+},
+{
+"s": "KARAMTARA",
+"n": "Karamtara Engineering Limited",
+"list": "2026-09-17",
+"issue": 254.0,
+"seg": "Mainboard"
+},
+{
+"s": "MPIMANIPAL",
+"n": "Manipal Payment and Identity Solutions Limited",
+"list": "2026-09-17",
+"issue": 339.0,
+"seg": "Mainboard"
+},
+{
+"s": "VINOD",
+"n": "Vinod Texworld Limited",
+"list": "2026-09-17",
+"issue": 94.0,
+"seg": "SME"
+},
+{
+"s": "GLASSWALL",
+"n": "Glass Wall Systems (India) Limited",
+"list": "2026-09-16",
+"issue": 182.0,
+"seg": "Mainboard"
+},
+{
+"s": "KANOHAR",
+"n": "Kanohar Electricals Limited",
+"list": "2026-09-16",
+"issue": 632.0,
+"seg": "Mainboard"
+},
+{
+"s": "PRASOLCHEM",
+"n": "Prasol Chemicals Limited",
+"list": "2026-09-16",
+"issue": 676.0,
+"seg": "Mainboard"
+},
+{
+"s": "PRANAV",
+"n": "Pranav Constructions Limited",
+"list": "2026-09-15",
+"issue": 124.0,
+"seg": "Mainboard"
+},
+{
+"s": "QUALIANCE",
+"n": "Qualiance International Limited",
+"list": "2026-09-11",
+"issue": 127.0,
+"seg": "SME"
+},
+{
+"s": "DEEPA",
+"n": "Deepa Jewellers Limited",
+"list": "2026-09-08",
+"issue": 177.0,
+"seg": "Mainboard"
+},
+{
+"s": "PERNIASPOP",
+"n": "Purple Style Labs Limited",
+"list": "2026-09-07",
+"issue": 575.0,
+"seg": "Mainboard"
+},
+{
+"s": "ASHUTOSH",
+"n": "Ashutosh Fibre Limited",
+"list": "2026-09-07",
+"issue": 92.0,
+"seg": "SME"
+},
+{
+"s": "SHANTIINOR",
+"n": "Shanti Inorganics Limited",
+"list": "2026-09-07",
+"issue": 83.0,
+"seg": "SME"
+},
+{
+"s": "ESDS",
+"n": "ESDS Software Solution Limited",
+"list": "2026-09-04",
+"issue": 429.0,
+"seg": "Mainboard"
+},
+{
+"s": "PRIORITY",
+"n": "Priority Jewels Limited",
+"list": "2026-09-04",
+"issue": 200.0,
+"seg": "Mainboard"
+},
+{
+"s": "LUMINO",
+"n": "Lumino Industries Limited",
+"list": "2026-09-03",
+"issue": 82.0,
+"seg": "Mainboard"
+},
+{
+"s": "ANNU",
+"n": "Annu Projects Limited",
+"list": "2026-09-02",
+"issue": 99.0,
+"seg": "Mainboard"
+},
+{
+"s": "SUMAX",
+"n": "Sumax Engineering Limited",
+"list": "2026-09-02",
+"issue": 101.0,
+"seg": "SME"
+},
+{
+"s": "SKYWAYS",
+"n": "Skyways Air Services Limited",
+"list": "2026-09-01",
+"issue": 138.0,
+"seg": "Mainboard"
+},
+{
+"s": "SYMBIOTEC",
+"n": "Symbiotec Pharmalab Limited",
+"list": "2026-09-01",
+"issue": 988.0,
+"seg": "Mainboard"
+},
+{
+"s": "HTEL",
+"n": "Hy-Tech Engineers Limited",
+"list": "2026-09-01",
+"issue": 53.0,
+"seg": "Mainboard"
+},
+{
+"s": "ABH",
+"n": "ABH Healthcare Limited",
+"list": "2026-09-01",
+"issue": 102.0,
+"seg": "SME"
+},
+{
+"s": "MADHURKNIT",
+"n": "Madhur Knit Crafts Limited",
+"list": "2026-09-01",
+"issue": 100.0,
+"seg": "SME"
+},
+{
+"s": "AUGMONT",
+"n": "Augmont Enterprises Limited",
+"list": "2026-08-31",
+"issue": 788.0,
+"seg": "Mainboard"
+},
+{
+"s": "TEMPSENS",
+"n": "Tempsens Instruments (India) Limited",
+"list": "2026-08-28",
+"issue": 300.0,
+"seg": "Mainboard"
+},
+{
+"s": "GAJA",
+"n": "Gaja Alternative Asset Management Limited",
+"list": "2026-08-26",
+"issue": 160.0,
+"seg": "Mainboard"
+},
+{
+"s": "SUNSHINE",
+"n": "Sunshine Pictures Limited",
+"list": "2026-08-25",
+"issue": 360.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHANKESH",
+"n": "Shankesh Jewellers Limited",
+"list": "2026-08-25",
+"issue": 93.0,
+"seg": "Mainboard"
+},
+{
+"s": "HORIZONIND",
+"n": "Horizon Industrial Parks Limited",
+"list": "2026-08-24",
+"issue": 60.0,
+"seg": "Mainboard"
+},
+{
+"s": "LALITHAA",
+"n": "Lalithaa Jewellery Mart Limited",
+"list": "2026-08-24",
+"issue": 201.0,
+"seg": "Mainboard"
+},
+{
+"s": "SKYTECH",
+"n": "Skytech Infinite Platform Limited",
+"list": "2026-08-21",
+"issue": 77.0,
+"seg": "SME"
+},
+{
+"s": "CREDENT",
+"n": "Credent Connect N Care Limited",
+"list": "2026-08-20",
+"issue": 189.0,
+"seg": "SME"
+},
+{
+"s": "BLEL",
+"n": "Behari Lal Engineering Limited",
+"list": "2026-08-19",
+"issue": 285.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHIPROCKET",
+"n": "Shiprocket Limited",
+"list": "2026-08-19",
+"issue": 97.0,
+"seg": "Mainboard"
+},
+{
+"s": "PRAMODINI",
+"n": "Pramodini Medicare Limited",
+"list": "2026-08-19",
+"issue": 118.0,
+"seg": "SME"
+},
+{
+"s": "MILKYMIST",
+"n": "Milky Mist Dairy Food Limited",
+"list": "2026-08-18",
+"issue": 140.0,
+"seg": "Mainboard"
+},
+{
+"s": "FASCINATE",
+"n": "Fascinate Textiles Limited",
+"list": "2026-08-24",
+"issue": 151.0,
+"seg": "SME"
+},
+{
+"s": "MOLBIO",
+"n": "Molbio Diagnostics Limited",
+"list": "2026-08-17",
+"issue": 807.0,
+"seg": "Mainboard"
+},
+{
+"s": "DHOOTTRANS",
+"n": "Dhoot Transmission Limited",
+"list": "2026-08-17",
+"issue": 871.0,
+"seg": "Mainboard"
+},
+{
+"s": "TECHNOCRAF",
+"n": "Technocraft Ventures Limited",
+"list": "2026-08-14",
+"issue": 212.0,
+"seg": "Mainboard"
+},
+{
+"s": "LEAP",
+"n": "Leap India Limited",
+"list": "2026-08-14",
+"issue": 159.0,
+"seg": "Mainboard"
+},
+{
+"s": "OPTIMYSTIX",
+"n": "Optimystix Entertainment India Limited",
+"list": "2026-08-14",
+"issue": 175.0,
+"seg": "SME"
+},
+{
+"s": "ARDEE",
+"n": "Ardee Industries Limited",
+"list": "2026-08-12",
+"issue": 53.0,
+"seg": "Mainboard"
+},
+{
+"s": "ANAWIL",
+"n": "Anawil Wire and Engineering Limited",
+"list": "2026-08-10",
+"issue": 270.0,
+"seg": "SME"
+},
+{
+"s": "JNPR",
+"n": "Juniper Green Energy Limited",
+"list": "2026-08-06",
+"issue": 225.0,
+"seg": "Mainboard"
+},
+{
+"s": "MVELECTRO",
+"n": "MV Electrosystems Limited",
+"list": "2026-08-06",
+"issue": 425.0,
+"seg": "Mainboard"
+},
+{
+"s": "MANIPALHOS",
+"n": "Manipal Health Enterprises Limited",
+"list": "2026-08-05",
+"issue": 590.0,
+"seg": "Mainboard"
+},
+{
+"s": "PROPSHOP",
+"n": "Propshop Events and Exhibitions Limited",
+"list": "2026-08-03",
+"issue": 69.0,
+"seg": "SME"
+},
+{
+"s": "LCL",
+"n": "Lohia Corp Limited",
+"list": "2026-07-30",
+"issue": 425.0,
+"seg": "Mainboard"
+},
+{
+"s": "INDOMIM",
+"n": "INDO-MIM Limited",
+"list": "2026-07-30",
+"issue": 485.0,
+"seg": "Mainboard"
+},
+{
+"s": "XTRANET",
+"n": "Xtranet Technologies Limited",
+"list": "2026-07-30",
+"issue": 127.0,
+"seg": "Mainboard"
+},
+{
+"s": "METALIC",
+"n": "Metalic Technoforge Limited",
+"list": "2026-07-28",
+"issue": 77.0,
+"seg": "SME"
+},
+{
+"s": "CMLL",
+"n": "Caliber Mining and Logistics Limited",
+"list": "2026-07-24",
+"issue": 424.0,
+"seg": "Mainboard"
+},
+{
+"s": "SBIFUNDS",
+"n": "SBI Funds Management Limited",
+"list": "2026-07-21",
+"issue": 574.0,
+"seg": "Mainboard"
+},
+{
+"s": "ALPINETEX",
+"n": "Alpine Texworld Limited",
+"list": "2026-07-21",
+"issue": 105.0,
+"seg": "Mainboard"
+},
+{
+"s": "LASERPOWER",
+"n": "Laser Power & Infra Limited",
+"list": "2026-07-16",
+"issue": 214.0,
+"seg": "Mainboard"
+},
+{
+"s": "HAPPY",
+"n": "Happy Steels Limited",
+"list": "2026-07-16",
+"issue": 66.0,
+"seg": "SME"
+},
+{
+"s": "KUSUMGAR",
+"n": "Kusumgar Limited",
+"list": "2026-07-15",
+"issue": 419.0,
+"seg": "Mainboard"
+},
+{
+"s": "ICELCO",
+"n": "IC Electricals Company Limited",
+"list": "2026-07-10",
+"issue": 99.0,
+"seg": "SME"
+},
+{
+"s": "KNACK",
+"n": "Knack Packaging Limited",
+"list": "2026-07-08",
+"issue": 170.0,
+"seg": "Mainboard"
+},
+{
+"s": "TEJA",
+"n": "Teja Engineering Industries Limited",
+"list": "2026-07-07",
+"issue": 220.0,
+"seg": "SME"
+},
+{
+"s": "VMOBILE",
+"n": "Vinit Mobile Limited",
+"list": "2026-07-07",
+"issue": 158.0,
+"seg": "SME"
+},
+{
+"s": "AASTHA",
+"n": "Aastha Spintex Limited",
+"list": "2026-07-06",
+"issue": 136.0,
+"seg": "Mainboard"
+},
+{
+"s": "CSM",
+"n": "CSM Technologies Limited",
+"list": "2026-07-02",
+"issue": 113.0,
+"seg": "Mainboard"
+},
+{
+"s": "CORDELIA",
+"n": "Waterways Leisure Tourism Limited",
+"list": "2026-07-01",
+"issue": 808.0,
+"seg": "Mainboard"
+},
+{
+"s": "RAMBHAJO",
+"n": "Advit Jewels Limited",
+"list": "2026-07-01",
+"issue": 138.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHREEDHAR",
+"n": "Shreedhar Spinners Limited",
+"list": "2026-07-01",
+"issue": 53.0,
+"seg": "SME"
+},
+{
+"s": "TURTLEMINT",
+"n": "Turtlemint Fintech Solutions Limited",
+"list": "2026-06-29",
+"issue": 152.0,
+"seg": "Mainboard"
+},
+{
+"s": "AVIENCE",
+"n": "Avience Biomedicals Limited",
+"list": "2026-06-25",
+"issue": 208.0,
+"seg": "SME"
+},
+{
+"s": "CLAYCRAFT",
+"n": "Clay Craft India Limited",
+"list": "2026-06-24",
+"issue": 203.0,
+"seg": "SME"
+},
+{
+"s": "UTKAL",
+"n": "Utkal Speciality Industries India Limited",
+"list": "2026-06-17",
+"issue": 66.0,
+"seg": "SME"
+},
+{
+"s": "HEXAGON",
+"n": "Hexagon Nutrition Limited",
+"list": "2026-06-12",
+"issue": 45.0,
+"seg": "Mainboard"
+},
+{
+"s": "GENXAI",
+"n": "GenXAI Analytics Limited",
+"list": "2026-06-12",
+"issue": 116.0,
+"seg": "SME"
+},
+{
+"s": "CMRGREEN",
+"n": "CMR Green Technologies Limited",
+"list": "2026-06-10",
+"issue": 192.0,
+"seg": "Mainboard"
+},
+{
+"s": "BMLL",
+"n": "Bio Medica Laboratories Limited",
+"list": "2026-05-29",
+"issue": 139.0,
+"seg": "SME"
+},
+{
+"s": "QLINE",
+"n": "Q-Line Biotech Limited",
+"list": "2026-05-29",
+"issue": 343.0,
+"seg": "SME"
+},
+{
+"s": "TEAMTECH",
+"n": "Teamtech Formwork Solutions Limited",
+"list": "2026-05-26",
+"issue": 63.0,
+"seg": "SME"
+},
+{
+"s": "NFPSAMPOOR",
+"n": "NFP Sampoorna Foods Limited",
+"list": "2026-05-25",
+"issue": 55.0,
+"seg": "SME"
+},
+{
+"s": "RFBL",
+"n": "RFBL Flexi Pack Limited",
+"list": "2026-05-19",
+"issue": 50.0,
+"seg": "SME"
+},
+{
+"s": "SIMCA",
+"n": "Simca Advertising Limited",
+"list": "2026-05-15",
+"issue": 183.0,
+"seg": "SME"
+},
+{
+"s": "VALUE360",
+"n": "Value 360 Communications Limited",
+"list": "2026-05-11",
+"issue": 98.0,
+"seg": "SME"
+},
+{
+"s": "KISSHT",
+"n": "Onemi Technology Solutions Limited",
+"list": "2026-05-08",
+"issue": 171.0,
+"seg": "Mainboard"
+},
+{
+"s": "AMBAAUTO",
+"n": "Amba Auto Sales and Services Limited",
+"list": "2026-05-05",
+"issue": 135.0,
+"seg": "SME"
+},
+{
+"s": "ADISOFT",
+"n": "Adisoft Technologies Limited",
+"list": "2026-04-30",
+"issue": 172.0,
+"seg": "SME"
+},
+{
+"s": "OMPOWER",
+"n": "Om Power Transmission Limited",
+"list": "2026-04-17",
+"issue": 175.0,
+"seg": "Mainboard"
+},
+{
+"s": "VIVIDEL",
+"n": "Vivid Electromech Limited",
+"list": "2026-04-07",
+"issue": 555.0,
+"seg": "SME"
+},
+{
+"s": "POWERICA",
+"n": "Powerica Limited",
+"list": "2026-04-02",
+"issue": 395.0,
+"seg": "Mainboard"
+},
+{
+"s": "SAIPARENT",
+"n": "Sai Parenteral's Limited",
+"list": "2026-04-02",
+"issue": 392.0,
+"seg": "Mainboard"
+},
+{
+"s": "AMIRCHAND",
+"n": "Amir Chand Jagdish Kumar (Exports) Limited",
+"list": "2026-04-02",
+"issue": 212.0,
+"seg": "Mainboard"
+},
+{
+"s": "CMPDI",
+"n": "Central Mine Planning & Design Institute Limited",
+"list": "2026-03-30",
+"issue": 172.0,
+"seg": "Mainboard"
+},
+{
+"s": "GSPCROP",
+"n": "GSP Crop Science Limited",
+"list": "2026-03-24",
+"issue": 320.0,
+"seg": "Mainboard"
+},
+{
+"s": "APSISAERO",
+"n": "Apsis Aerocom Limited",
+"list": "2026-03-18",
+"issue": 110.0,
+"seg": "SME"
+},
+{
+"s": "INNOVISION",
+"n": "Innovision Limited",
+"list": "2026-03-23",
+"issue": 519.0,
+"seg": "Mainboard"
+},
+{
+"s": "RSL",
+"n": "Rajputana Stainless Limited",
+"list": "2026-03-19",
+"issue": 122.0,
+"seg": "Mainboard"
+},
+{
+"s": "SPCON",
+"n": "Srinibas Pradhan Constructions Limited",
+"list": "2026-03-13",
+"issue": 98.0,
+"seg": "SME"
+},
+{
+"s": "SEDEMAC",
+"n": "Sedemac Mechatronics Limited",
+"list": "2026-03-11",
+"issue": 1352.0,
+"seg": "Mainboard"
+},
+{
+"s": "ACETEC",
+"n": "Acetech E-Commerce Limited",
+"list": "2026-03-09",
+"issue": 112.0,
+"seg": "SME"
+},
+{
+"s": "STRIDERS",
+"n": "Striders Impex Limited",
+"list": "2026-03-06",
+"issue": 72.0,
+"seg": "SME"
+},
+{
+"s": "OMNI",
+"n": "Omnitech Engineering Limited",
+"list": "2026-03-05",
+"issue": 227.0,
+"seg": "Mainboard"
+},
+{
+"s": "YAAP",
+"n": "Yaap Digital Limited",
+"list": "2026-03-05",
+"issue": 145.0,
+"seg": "SME"
+},
+{
+"s": "PNGSREVA",
+"n": "PNGS Reva Diamond Jewellery Limited",
+"list": "2026-03-04",
+"issue": 386.0,
+"seg": "Mainboard"
+},
+{
+"s": "SRTL",
+"n": "Shree Ram Twistex Limited",
+"list": "2026-03-02",
+"issue": 104.0,
+"seg": "Mainboard"
+},
+{
+"s": "CLEANMAX",
+"n": "Clean Max Enviro Energy Solutions Limited",
+"list": "2026-03-02",
+"issue": 1053.0,
+"seg": "Mainboard"
+},
+{
+"s": "MOBILISE",
+"n": "Mobilise App Lab Limited",
+"list": "2026-03-02",
+"issue": 80.0,
+"seg": "SME"
+},
+{
+"s": "GAUDIUMIVF",
+"n": "Gaudium IVF and Women Health Limited",
+"list": "2026-02-27",
+"issue": 79.0,
+"seg": "Mainboard"
+},
+{
+"s": "MANILAM",
+"n": "Manilam Industries India Limited",
+"list": "2026-02-27",
+"issue": 69.0,
+"seg": "SME"
+},
+{
+"s": "MARUSHIKA",
+"n": "Marushika Technology Limited",
+"list": "2026-02-19",
+"issue": 117.0,
+"seg": "SME"
+},
+{
+"s": "FRACTAL",
+"n": "Fractal Analytics Limited",
+"list": "2026-02-16",
+"issue": 900.0,
+"seg": "Mainboard"
+},
+{
+"s": "AYE",
+"n": "Aye Finance Limited",
+"list": "2026-02-16",
+"issue": 129.0,
+"seg": "Mainboard"
+},
+{
+"s": "BIOPOL",
+"n": "Biopol Chemicals Limited",
+"list": "2026-02-13",
+"issue": 108.0,
+"seg": "SME"
+},
+{
+"s": "BRANDMAN",
+"n": "Brandman Retail Limited",
+"list": "2026-02-11",
+"issue": 176.0,
+"seg": "SME"
+},
+{
+"s": "GJL",
+"n": "Grover Jewells Limited",
+"list": "2026-02-11",
+"issue": 88.0,
+"seg": "SME"
+},
+{
+"s": "CKKRETAIL",
+"n": "C K K Retail Mart Limited",
+"list": "2026-02-06",
+"issue": 163.0,
+"seg": "SME"
+},
+{
+"s": "KRMAYURVED",
+"n": "KRM Ayurveda Limited",
+"list": "2026-01-29",
+"issue": 135.0,
+"seg": "SME"
+},
+{
+"s": "SHADOWFAX",
+"n": "Shadowfax Technologies Limited",
+"list": "2026-01-28",
+"issue": 124.0,
+"seg": "Mainboard"
+},
+{
+"s": "ARMOUR",
+"n": "Armour Security (India). Ltd",
+"list": "2026-01-22",
+"issue": 57.0,
+"seg": "SME"
+},
+{
+"s": "AMAGI",
+"n": "Amagi Media Labs Limited",
+"list": "2026-01-21",
+"issue": 361.0,
+"seg": "Mainboard"
+},
+{
+"s": "AVANA",
+"n": "Avana Electrosystems Limited",
+"list": "2026-01-20",
+"issue": 59.0,
+"seg": "SME"
+},
+{
+"s": "BHARATCOAL",
+"n": "Bharat Coking Coal Limited",
+"list": "2026-01-19",
+"issue": 23.0,
+"seg": "Mainboard"
+},
+{
+"s": "VICTORYEV",
+"n": "Victory Electric Vehicles International Limited",
+"list": "2026-01-14",
+"issue": 41.0,
+"seg": "SME"
+},
+{
+"s": "E2ERAIL",
+"n": "E TO E Transportation Infrastructure Limited",
+"list": "2026-01-02",
+"issue": 174.0,
+"seg": "SME"
+},
+{
+"s": "DHARARAIL",
+"n": "Dhara Rail Projects Limited",
+"list": "2025-12-31",
+"issue": 126.0,
+"seg": "SME"
+},
+{
+"s": "GKSL",
+"n": "Gujarat Kidney and Super Speciality Limited",
+"list": "2025-12-30",
+"issue": 114.0,
+"seg": "Mainboard"
+},
+{
+"s": "EPWINDIA",
+"n": "EPW India Limited",
+"list": "2025-12-30",
+"issue": 97.0,
+"seg": "SME"
+},
+{
+"s": "SOCL",
+"n": "Sundrex Oil Company Limited",
+"list": "2025-12-30",
+"issue": 86.0,
+"seg": "SME"
+},
+{
+"s": "SHYAMDHANI",
+"n": "Shyam Dhani Industries Limited",
+"list": "2025-12-30",
+"issue": 70.0,
+"seg": "SME"
+},
+{
+"s": "MARC",
+"n": "Marc Technocrats Limited",
+"list": "2025-12-24",
+"issue": 93.0,
+"seg": "SME"
+},
+{
+"s": "KSHINTL",
+"n": "KSH International Limited",
+"list": "2025-12-23",
+"issue": 384.0,
+"seg": "Mainboard"
+},
+{
+"s": "ICICIAMC",
+"n": "ICICI Prudential Asset Management Company Limited",
+"list": "2025-12-19",
+"issue": 2165.0,
+"seg": "Mainboard"
+},
+{
+"s": "EXIMROUTES",
+"n": "Exim Routes Limited",
+"list": "2025-12-19",
+"issue": 88.0,
+"seg": "SME"
+},
+{
+"s": "ASHWINI",
+"n": "Ashwini Container Movers Limited",
+"list": "2025-12-19",
+"issue": 142.0,
+"seg": "SME"
+},
+{
+"s": "PARKHOSPS",
+"n": "Park Medi World Limited",
+"list": "2025-12-17",
+"issue": 162.0,
+"seg": "Mainboard"
+},
+{
+"s": "NEPHROPLUS",
+"n": "Nephrocare Health Services Limited",
+"list": "2025-12-17",
+"issue": 460.0,
+"seg": "Mainboard"
+},
+{
+"s": "WAKEFIT",
+"n": "Wakefit Innovations Limited",
+"list": "2025-12-15",
+"issue": 195.0,
+"seg": "Mainboard"
+},
+{
+"s": "CORONA",
+"n": "Corona Remedies Limited",
+"list": "2025-12-15",
+"issue": 1062.0,
+"seg": "Mainboard"
+},
+{
+"s": "ENCOMPAS",
+"n": "Encompass Design India Limited",
+"list": "2025-12-12",
+"issue": 107.0,
+"seg": "SME"
+},
+{
+"s": "FWSTC",
+"n": "Flywings Simulator Training Centre Limited",
+"list": "2025-12-12",
+"issue": 191.0,
+"seg": "SME"
+},
+{
+"s": "MEESHO",
+"n": "Meesho Limited",
+"list": "2025-12-10",
+"issue": 111.0,
+"seg": "Mainboard"
+},
+{
+"s": "AEQUS",
+"n": "Aequs Limited",
+"list": "2025-12-10",
+"issue": 124.0,
+"seg": "Mainboard"
+},
+{
+"s": "VIDYAWIRES",
+"n": "Vidya Wires Limited",
+"list": "2025-12-10",
+"issue": 52.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHRIKANHA",
+"n": "Shri Kanha Stainless Limited",
+"list": "2025-12-10",
+"issue": 90.0,
+"seg": "SME"
+},
+{
+"s": "NEOCHEM",
+"n": "Neochem Bio Solutions Limited",
+"list": "2025-12-09",
+"issue": 98.0,
+"seg": "SME"
+},
+{
+"s": "CSSL",
+"n": "Clear Secured Services Limited",
+"list": "2025-12-08",
+"issue": 132.0,
+"seg": "SME"
+},
+{
+"s": "SPEB",
+"n": "Speb Adhesives Limited",
+"list": "2025-12-08",
+"issue": 56.0,
+"seg": "SME"
+},
+{
+"s": "INVICTA",
+"n": "Invicta Diagnostic Limited",
+"list": "2025-12-08",
+"issue": 85.0,
+"seg": "SME"
+},
+{
+"s": "SUDEEPPHRM",
+"n": "Sudeep Pharma Limited",
+"list": "2025-11-28",
+"issue": 593.0,
+"seg": "Mainboard"
+},
+{
+"s": "EXCELSOFT",
+"n": "Excelsoft Technologies Limited",
+"list": "2025-11-26",
+"issue": 120.0,
+"seg": "Mainboard"
+},
+{
+"s": "CAPILLARY",
+"n": "Capillary Technologies India Limited",
+"list": "2025-11-21",
+"issue": 577.0,
+"seg": "Mainboard"
+},
+{
+"s": "UTLSOLAR",
+"n": "Fujiyama Power Systems Limited",
+"list": "2025-11-20",
+"issue": 228.0,
+"seg": "Mainboard"
+},
+{
+"s": "TENNIND",
+"n": "Tenneco Clean Air India Limited",
+"list": "2025-11-19",
+"issue": 397.0,
+"seg": "Mainboard"
+},
+{
+"s": "PWL",
+"n": "Physicswallah Limited",
+"list": "2025-11-18",
+"issue": 109.0,
+"seg": "Mainboard"
+},
+{
+"s": "EMMVEE",
+"n": "Emmvee Photovoltaic Power Limited",
+"list": "2025-11-18",
+"issue": 217.0,
+"seg": "Mainboard"
+},
+{
+"s": "PINELABS",
+"n": "Pine Labs Limited",
+"list": "2025-11-14",
+"issue": 221.0,
+"seg": "Mainboard"
+},
+{
+"s": "CURIS",
+"n": "Curis Lifesciences Limited",
+"list": "2025-11-14",
+"issue": 128.0,
+"seg": "SME"
+},
+{
+"s": "FINBUD",
+"n": "Finbud Financial Services Limited",
+"list": "2025-11-13",
+"issue": 142.0,
+"seg": "SME"
+},
+{
+"s": "GROWW",
+"n": "Billionbrains Garage Ventures Limited",
+"list": "2025-11-12",
+"issue": 100.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHETHJI",
+"n": "Shreeji Global FMCG Limited",
+"list": "2025-11-12",
+"issue": 125.0,
+"seg": "SME"
+},
+{
+"s": "LENSKART",
+"n": "Lenskart Solutions Limited",
+"list": "2025-11-10",
+"issue": 402.0,
+"seg": "Mainboard"
+},
+{
+"s": "STUDDS",
+"n": "Studds Accessories Limited",
+"list": "2025-11-07",
+"issue": 585.0,
+"seg": "Mainboard"
+},
+{
+"s": "ORKLAINDIA",
+"n": "Orkla India Limited",
+"list": "2025-11-06",
+"issue": 730.0,
+"seg": "Mainboard"
+},
+{
+"s": "JAYESH",
+"n": "Jayesh Logistics Limited",
+"list": "2025-11-03",
+"issue": 122.0,
+"seg": "SME"
+},
+{
+"s": "MIDWESTLTD",
+"n": "Midwest Limited",
+"list": "2025-10-24",
+"issue": 1065.0,
+"seg": "Mainboard"
+},
+{
+"s": "RUBICON",
+"n": "Rubicon Research Limited",
+"list": "2025-10-16",
+"issue": 485.0,
+"seg": "Mainboard"
+},
+{
+"s": "CRAMC",
+"n": "Canara Robeco Asset Management Company Limited",
+"list": "2025-10-16",
+"issue": 266.0,
+"seg": "Mainboard"
+},
+{
+"s": "LGEINDIA",
+"n": "LG Electronics India Limited",
+"list": "2025-10-14",
+"issue": 1140.0,
+"seg": "Mainboard"
+},
+{
+"s": "WEWORK",
+"n": "WeWork India Management Limited",
+"list": "2025-10-10",
+"issue": 648.0,
+"seg": "Mainboard"
+},
+{
+"s": "ADVANCE",
+"n": "Advance Agrolife Limited",
+"list": "2025-10-08",
+"issue": 100.0,
+"seg": "Mainboard"
+},
+{
+"s": "MUNISH",
+"n": "Munish Forge Limited",
+"list": "2025-10-08",
+"issue": 96.0,
+"seg": "SME"
+},
+{
+"s": "BAGDIGITAL",
+"n": "B.A.G. Convergence Limited",
+"list": "2025-10-08",
+"issue": 87.0,
+"seg": "SME"
+},
+{
+"s": "SHEEL",
+"n": "Sheel Biotech Limited",
+"list": "2025-10-08",
+"issue": 63.0,
+"seg": "SME"
+},
+{
+"s": "GREENLEAF",
+"n": "Greenleaf Envirotech Limited",
+"list": "2025-10-09",
+"issue": 136.0,
+"seg": "SME"
+},
+{
+"s": "FABTECH",
+"n": "Fabtech Technologies Limited",
+"list": "2025-10-07",
+"issue": 191.0,
+"seg": "Mainboard"
+},
+{
+"s": "GLOTTIS",
+"n": "Glottis Limited",
+"list": "2025-10-07",
+"issue": 129.0,
+"seg": "Mainboard"
+},
+{
+"s": "OMFREIGHT",
+"n": "Om Freight Forwarders Limited",
+"list": "2025-10-08",
+"issue": 135.0,
+"seg": "Mainboard"
+},
+{
+"s": "VIJAYPD",
+"n": "Vijaypd Ceutical Limited",
+"list": "2025-10-07",
+"issue": 35.0,
+"seg": "SME"
+},
+{
+"s": "SUBAHOTELS",
+"n": "Suba Hotels Limited",
+"list": "2025-10-07",
+"issue": 111.0,
+"seg": "SME"
+},
+{
+"s": "PACEDIGITK",
+"n": "Pace Digitek Limited",
+"list": "2025-10-06",
+"issue": 219.0,
+"seg": "Mainboard"
+},
+{
+"s": "MPEL",
+"n": "Manas Polymers and Energies Limited",
+"list": "2025-10-06",
+"issue": 81.0,
+"seg": "SME"
+},
+{
+"s": "TRUALT",
+"n": "TruAlt Bioenergy Limited",
+"list": "2025-10-03",
+"issue": 496.0,
+"seg": "Mainboard"
+},
+{
+"s": "JKIPL",
+"n": "Jinkushal Industries Limited",
+"list": "2025-10-03",
+"issue": 121.0,
+"seg": "Mainboard"
+},
+{
+"s": "JAINREC",
+"n": "Jain Resource Recycling Limited",
+"list": "2025-10-01",
+"issue": 232.0,
+"seg": "Mainboard"
+},
+{
+"s": "EPACKPEB",
+"n": "Epack Prefab Technologies Limited",
+"list": "2025-10-01",
+"issue": 204.0,
+"seg": "Mainboard"
+},
+{
+"s": "BMWVENTLTD",
+"n": "BMW Ventures Limited",
+"list": "2025-10-01",
+"issue": 99.0,
+"seg": "Mainboard"
+},
+{
+"s": "GURUNANAK",
+"n": "Gurunanak Agriculture India Limited",
+"list": "2025-10-01",
+"issue": 75.0,
+"seg": "SME"
+},
+{
+"s": "STYL",
+"n": "Seshaasai Technologies Limited",
+"list": "2025-09-30",
+"issue": 423.0,
+"seg": "Mainboard"
+},
+{
+"s": "SOLARWORLD",
+"n": "Solarworld Energy Solutions Limited",
+"list": "2025-09-30",
+"issue": 351.0,
+"seg": "Mainboard"
+},
+{
+"s": "JARO",
+"n": "Jaro Institute of Technology Management and Research Limited",
+"list": "2025-09-30",
+"issue": 890.0,
+"seg": "Mainboard"
+},
+{
+"s": "ARSSBL",
+"n": "Anand Rathi Share and Stock Brokers Limited",
+"list": "2025-09-30",
+"issue": 414.0,
+"seg": "Mainboard"
+},
+{
+"s": "ECOLINE",
+"n": "Ecoline Exim Limited",
+"list": "2025-09-30",
+"issue": 141.0,
+"seg": "SME"
+},
+{
+"s": "MGSL",
+"n": "Matrix Geo Solutions Limited",
+"list": "2025-09-30",
+"issue": 104.0,
+"seg": "SME"
+},
+{
+"s": "ATLANTAELE",
+"n": "Atlanta Electricals Limited",
+"list": "2025-09-29",
+"issue": 754.0,
+"seg": "Mainboard"
+},
+{
+"s": "GANESHCP",
+"n": "Ganesh Consumer Products Limited",
+"list": "2025-09-29",
+"issue": 322.0,
+"seg": "Mainboard"
+},
+{
+"s": "PRIMECAB",
+"n": "Prime Cable Industries Limited",
+"list": "2025-09-29",
+"issue": 83.0,
+"seg": "SME"
+},
+{
+"s": "GKENERGY",
+"n": "GK Energy Limited",
+"list": "2025-09-26",
+"issue": 153.0,
+"seg": "Mainboard"
+},
+{
+"s": "SAATVIK",
+"n": "Saatvik Green Energy Limited",
+"list": "2025-09-26",
+"issue": 465.0,
+"seg": "Mainboard"
+},
+{
+"s": "SIDDHICOTS",
+"n": "Siddhi Cotspin Limited",
+"list": "2025-09-26",
+"issue": 108.0,
+"seg": "SME"
+},
+{
+"s": "IVALUE",
+"n": "Ivalue Infosolutions Limited",
+"list": "2025-09-25",
+"issue": 299.0,
+"seg": "Mainboard"
+},
+{
+"s": "VMSTMT",
+"n": "VMS TMT Limited",
+"list": "2025-09-24",
+"issue": 99.0,
+"seg": "Mainboard"
+},
+{
+"s": "EUROPRATIK",
+"n": "Euro Pratik Sales Limited",
+"list": "2025-09-23",
+"issue": 247.0,
+"seg": "Mainboard"
+},
+{
+"s": "TECHD",
+"n": "TechD Cybersecurity Limited",
+"list": "2025-09-22",
+"issue": 193.0,
+"seg": "SME"
+},
+{
+"s": "URBANCO",
+"n": "Urban Company Limited",
+"list": "2025-09-17",
+"issue": 103.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHRINGARMS",
+"n": "Shringar House of Mangalsutra Limited",
+"list": "2025-09-17",
+"issue": 165.0,
+"seg": "Mainboard"
+},
+{
+"s": "DEVX",
+"n": "Dev Accelerator Limited",
+"list": "2025-09-17",
+"issue": 61.0,
+"seg": "Mainboard"
+},
+{
+"s": "GML",
+"n": "Galaxy Medicare Limited",
+"list": "2025-09-17",
+"issue": 54.0,
+"seg": "SME"
+},
+{
+"s": "TAURIAN",
+"n": "Taurian MPS Limited",
+"list": "2025-09-16",
+"issue": 171.0,
+"seg": "SME"
+},
+{
+"s": "VIGOR",
+"n": "Vigor Plast India Limited",
+"list": "2025-09-12",
+"issue": 81.0,
+"seg": "SME"
+},
+{
+"s": "OPTIVALUE",
+"n": "Optivalue Tek Consulting Limited",
+"list": "2025-09-10",
+"issue": 84.0,
+"seg": "SME"
+},
+{
+"s": "AMANTA",
+"n": "Amanta Healthcare Limited",
+"list": "2025-09-09",
+"issue": 126.0,
+"seg": "Mainboard"
+},
+{
+"s": "SNEHAA",
+"n": "Snehaa Organics Limited",
+"list": "2025-09-05",
+"issue": 122.0,
+"seg": "SME"
+},
+{
+"s": "AHCL",
+"n": "Anlon Healthcare Limited",
+"list": "2025-09-03",
+"issue": 91.0,
+"seg": "Mainboard"
+},
+{
+"s": "VIKRAN",
+"n": "Vikran Engineering Limited",
+"list": "2025-09-03",
+"issue": 97.0,
+"seg": "Mainboard"
+},
+{
+"s": "CURRENT",
+"n": "Current Infraprojects Limited",
+"list": "2025-09-03",
+"issue": 80.0,
+"seg": "SME"
+},
+{
+"s": "SATTVAENGG",
+"n": "Sattva Engineering Construction Limited",
+"list": "2025-09-03",
+"issue": 75.0,
+"seg": "SME"
+},
+{
+"s": "ANONDITA",
+"n": "Anondita Medicare Limited",
+"list": "2025-09-01",
+"issue": 145.0,
+"seg": "SME"
+},
+{
+"s": "SHIVASHRIT",
+"n": "Shivashrit Foods Limited",
+"list": "2025-09-01",
+"issue": 142.0,
+"seg": "SME"
+},
+{
+"s": "CLASSICEIL",
+"n": "Classic Electrodes (India) Limited",
+"list": "2025-09-01",
+"issue": 87.0,
+"seg": "SME"
+},
+{
+"s": "ARCIIL",
+"n": "ARC Insulation & Insulators Limited",
+"list": "2025-08-29",
+"issue": 125.0,
+"seg": "SME"
+},
+{
+"s": "MEIL",
+"n": "Mangal Electrical Industries Limited",
+"list": "2025-08-28",
+"issue": 561.0,
+"seg": "Mainboard"
+},
+{
+"s": "VIKRAMSOLR",
+"n": "Vikram Solar Limited",
+"list": "2025-08-26",
+"issue": 332.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHREEJISPG",
+"n": "Shreeji Shipping Global Limited",
+"list": "2025-08-26",
+"issue": 252.0,
+"seg": "Mainboard"
+},
+{
+"s": "GEMAROMA",
+"n": "Gem Aromatics Limited",
+"list": "2025-08-26",
+"issue": 325.0,
+"seg": "Mainboard"
+},
+{
+"s": "PATELRMART",
+"n": "Patel Retail Limited",
+"list": "2025-08-26",
+"issue": 255.0,
+"seg": "Mainboard"
+},
+{
+"s": "STUDIOLSD",
+"n": "Studio LSD Limited",
+"list": "2025-08-25",
+"issue": 54.0,
+"seg": "SME"
+},
+{
+"s": "REGAAL",
+"n": "Regaal Resources Limited",
+"list": "2025-08-20",
+"issue": 102.0,
+"seg": "Mainboard"
+},
+{
+"s": "MRIL",
+"n": "Mahendra Realtors & Infrastructure Limited",
+"list": "2025-08-20",
+"issue": 85.0,
+"seg": "SME"
+},
+{
+"s": "BLUESTONE",
+"n": "BlueStone Jewellery and Lifestyle Limited",
+"list": "2025-08-19",
+"issue": 517.0,
+"seg": "Mainboard"
+},
+{
+"s": "AMCL",
+"n": "ANB Metal Cast Limited",
+"list": "2025-08-18",
+"issue": 156.0,
+"seg": "SME"
+},
+{
+"s": "MEDISTEP",
+"n": "Medistep Healthcare Limited",
+"list": "2025-08-18",
+"issue": 43.0,
+"seg": "SME"
+},
+{
+"s": "ALLTIME",
+"n": "All Time Plastics Limited",
+"list": "2025-08-14",
+"issue": 275.0,
+"seg": "Mainboard"
+},
+{
+"s": "JSWCEMENT",
+"n": "JSW Cement Limited",
+"list": "2025-08-14",
+"issue": 147.0,
+"seg": "Mainboard"
+},
+{
+"s": "CONNPLEX",
+"n": "Connplex Cinemas Limited",
+"list": "2025-08-14",
+"issue": 177.0,
+"seg": "SME"
+},
+{
+"s": "SAWALIYA",
+"n": "Sawaliya Food Products Limited",
+"list": "2025-08-14",
+"issue": 120.0,
+"seg": "SME"
+},
+{
+"s": "HILINFRA",
+"n": "Highway Infrastructure Limited",
+"list": "2025-08-12",
+"issue": 70.0,
+"seg": "Mainboard"
+},
+{
+"s": "BHADORA",
+"n": "Bhadora Industries Limited",
+"list": "2025-08-11",
+"issue": 103.0,
+"seg": "SME"
+},
+{
+"s": "AARADHYA",
+"n": "Aaradhya Disposal Industries Limited",
+"list": "2025-08-11",
+"issue": 116.0,
+"seg": "SME"
+},
+{
+"s": "PARTH",
+"n": "Parth Electricals & Engineering Limited",
+"list": "2025-08-11",
+"issue": 170.0,
+"seg": "SME"
+},
+{
+"s": "JYOTIGLOBL",
+"n": "Jyoti Global Plast Limited",
+"list": "2025-08-11",
+"issue": 66.0,
+"seg": "SME"
+},
+{
+"s": "FLYSBS",
+"n": "FlySBS Aviation Limited",
+"list": "2025-08-08",
+"issue": 225.0,
+"seg": "SME"
+},
+{
+"s": "RNPL",
+"n": "Renol Polychem Limited",
+"list": "2025-08-07",
+"issue": 105.0,
+"seg": "SME"
+},
+{
+"s": "CUDML",
+"n": "Cash Ur Drive Marketing Limited",
+"list": "2025-08-07",
+"issue": 130.0,
+"seg": "SME"
+},
+{
+"s": "LOTUSDEV",
+"n": "Sri Lotus Developers and Realty Limited",
+"list": "2025-08-06",
+"issue": 150.0,
+"seg": "Mainboard"
+},
+{
+"s": "MBEL",
+"n": "M&B Engineering Limited",
+"list": "2025-08-06",
+"issue": 385.0,
+"seg": "Mainboard"
+},
+{
+"s": "LAXMIINDIA",
+"n": "Laxmi India Finance Limited",
+"list": "2025-08-05",
+"issue": 158.0,
+"seg": "Mainboard"
+},
+{
+"s": "CPPLUS",
+"n": "Aditya Infotech Limited",
+"list": "2025-08-05",
+"issue": 675.0,
+"seg": "Mainboard"
+},
+{
+"s": "KAYTEX",
+"n": "Kaytex Fabrics Limited",
+"list": "2025-08-05",
+"issue": 180.0,
+"seg": "SME"
+},
+{
+"s": "SHANTIGOLD",
+"n": "Shanti Gold International Limited",
+"list": "2025-08-01",
+"issue": 199.0,
+"seg": "Mainboard"
+},
+{
+"s": "SELLOWRAP",
+"n": "Sellowrap Industries Limited",
+"list": "2025-08-01",
+"issue": 83.0,
+"seg": "SME"
+},
+{
+"s": "BRIGHOTEL",
+"n": "Brigade Hotel Ventures Limited",
+"list": "2025-07-31",
+"issue": 90.0,
+"seg": "Mainboard"
+},
+{
+"s": "EBGNG",
+"n": "GNG Electronics Limited",
+"list": "2025-07-30",
+"issue": 237.0,
+"seg": "Mainboard"
+},
+{
+"s": "INDIQUBE",
+"n": "Indiqube Spaces Limited",
+"list": "2025-07-30",
+"issue": 237.0,
+"seg": "Mainboard"
+},
+{
+"s": "TSC",
+"n": "TSC India Limited",
+"list": "2025-07-30",
+"issue": 70.0,
+"seg": "SME"
+},
+{
+"s": "SAVY",
+"n": "Savy Infra and Logistics Limited",
+"list": "2025-07-28",
+"issue": 120.0,
+"seg": "SME"
+},
+{
+"s": "ANTHEM",
+"n": "Anthem Biosciences Limited",
+"list": "2025-07-21",
+"issue": 570.0,
+"seg": "Mainboard"
+},
+{
+"s": "SPUNWEB",
+"n": "Spunweb Nonwoven Limited",
+"list": "2025-07-21",
+"issue": 96.0,
+"seg": "SME"
+},
+{
+"s": "SMARTWORKS",
+"n": "Smartworks Coworking Spaces Limited",
+"list": "2025-07-17",
+"issue": 407.0,
+"seg": "Mainboard"
+},
+{
+"s": "TRAVELFOOD",
+"n": "Travel Food Services Limited",
+"list": "2025-07-14",
+"issue": 1100.0,
+"seg": "Mainboard"
+},
+{
+"s": "SMARTEN",
+"n": "Smarten Power Systems Limited",
+"list": "2025-07-14",
+"issue": 100.0,
+"seg": "SME"
+},
+{
+"s": "WHITEFORCE",
+"n": "Happy Square Outsourcing Services Limited",
+"list": "2025-07-10",
+"issue": 76.0,
+"seg": "SME"
+},
+{
+"s": "CRIZAC",
+"n": "CRIZAC LIMITED",
+"list": "2025-07-09",
+"issue": 245.0,
+"seg": "Mainboard"
+},
+{
+"s": "PUSHPA",
+"n": "Pushpa Jewellers Limited",
+"list": "2025-07-07",
+"issue": 147.0,
+"seg": "SME"
+},
+{
+"s": "SILKY",
+"n": "Silky Overseas Limited",
+"list": "2025-07-07",
+"issue": 161.0,
+"seg": "SME"
+},
+{
+"s": "CEDAAR",
+"n": "Cedaar Textile Limited",
+"list": "2025-07-07",
+"issue": 140.0,
+"seg": "SME"
+},
+{
+"s": "IGCL",
+"n": "Indogulf Cropsciences Limited",
+"list": "2025-07-03",
+"issue": 111.0,
+"seg": "Mainboard"
+},
+{
+"s": "MMEL",
+"n": "Moving Media Entertainment Limited",
+"list": "2025-07-03",
+"issue": 70.0,
+"seg": "SME"
+},
+{
+"s": "PROFX",
+"n": "PRO FX Tech Limited",
+"list": "2025-07-03",
+"issue": 87.0,
+"seg": "SME"
+},
+{
+"s": "SAMBHV",
+"n": "Sambhv Steel Tubes Limited",
+"list": "2025-07-02",
+"issue": 82.0,
+"seg": "Mainboard"
+},
+{
+"s": "HDBFS",
+"n": "HDB Financial Services Limited",
+"list": "2025-07-02",
+"issue": 740.0,
+"seg": "Mainboard"
+},
+{
+"s": "SUNTECH",
+"n": "Suntech Infra Solutions Limited",
+"list": "2025-07-02",
+"issue": 86.0,
+"seg": "SME"
+},
+{
+"s": "RTL",
+"n": "Rama Telecom Limited",
+"list": "2025-07-02",
+"issue": 68.0,
+"seg": "SME"
+},
+{
+"s": "KALPATARU",
+"n": "Kalpataru Limited",
+"list": "2025-07-01",
+"issue": 414.0,
+"seg": "Mainboard"
+},
+{
+"s": "GLOBECIVIL",
+"n": "Globe Civil Projects Limited",
+"list": "2025-07-01",
+"issue": 71.0,
+"seg": "Mainboard"
+},
+{
+"s": "ELLEN",
+"n": "Ellenbarrie Industrial Gases Limited",
+"list": "2025-07-01",
+"issue": 400.0,
+"seg": "Mainboard"
+},
+{
+"s": "SHKSIL",
+"n": "Shri Hare-Krishna Sponge Iron Limited",
+"list": "2025-07-01",
+"issue": 59.0,
+"seg": "SME"
+},
+{
+"s": "SAFEENTP",
+"n": "Safe Enterprises Retail Fixtures Limited",
+"list": "2025-06-27",
+"issue": 138.0,
+"seg": "SME"
+},
+{
+"s": "AAKAAR",
+"n": "Aakaar Medical Technologies Limited",
+"list": "2025-06-27",
+"issue": 72.0,
+"seg": "SME"
+},
+{
+"s": "MAYASHEEL",
+"n": "Mayasheel Ventures Limited",
+"list": "2025-06-27",
+"issue": 47.0,
+"seg": "SME"
+},
+{
+"s": "ARISINFRA",
+"n": "Arisinfra Solutions Limited",
+"list": "2025-06-25",
+"issue": 222.0,
+"seg": "Mainboard"
+},
+{
+"s": "INFLUX",
+"n": "Influx Healthtech Limited",
+"list": "2025-06-25",
+"issue": 96.0,
+"seg": "SME"
+},
+{
+"s": "EEPL",
+"n": "Eppeltone Engineers Limited",
+"list": "2025-06-24",
+"issue": 128.0,
+"seg": "SME"
+},
+{
+"s": "PATILAUTOM",
+"n": "Patil Automation Limited",
+"list": "2025-06-23",
+"issue": 120.0,
+"seg": "SME"
+},
+{
+"s": "SAMAY",
+"n": "Samay Project Services Limited",
+"list": "2025-06-23",
+"issue": 34.0,
+"seg": "SME"
+},
+{
+"s": "OSWALPUMPS",
+"n": "Oswal Pumps Limited",
+"list": "2025-06-20",
+"issue": 614.0,
+"seg": "Mainboard"
+},
+{
+"s": "MONOLITH",
+"n": "Monolithisch India Limited",
+"list": "2025-06-19",
+"issue": 143.0,
+"seg": "SME"
+},
+{
+"s": "JAINIK",
+"n": "Jainik Power Cables Limited",
+"list": "2025-06-17",
+"issue": 110.0,
+"seg": "SME"
+},
+{
+"s": "SACHEEROME",
+"n": "Sacheerome Limited",
+"list": "2025-06-16",
+"issue": 102.0,
+"seg": "SME"
+},
+{
+"s": "GANGABATH",
+"n": "Ganga Bath Fittings Limited",
+"list": "2025-06-11",
+"issue": 49.0,
+"seg": "SME"
+},
+{
+"s": "ADANIENPP1",
+"n": "Adani Enterprises Limited",
+"list": "2026-02-10",
+"issue": 450.0,
+"seg": "Mainboard"
+},
+{
+"s": "ADANIENPP1",
+"n": "Adani Enterprises Limited",
+"list": "2026-02-10",
+"issue": 450.0,
+"seg": "Mainboard"
+}
+],
+"cur": [
+{
+"s": "ADD",
+"n": "Alps Digital Devices Limited",
+"open": "2026-12-15",
+"close": "2026-12-17",
+"band": "Rs.112 to Rs.118",
+"seg": "SME"
+},
+{
+"s": "DASRA",
+"n": "Dasra Healthcare Limited",
+"open": "2026-12-15",
+"close": "2026-12-17",
+"band": "Rs.184 to Rs.194",
+"seg": "SME"
+},
+{
+"s": "SILLVERTON",
+"n": "Sillverton Industries Limited",
+"open": "2026-12-16",
+"close": "2026-12-18",
+"band": "Rs.68 to Rs.72",
+"seg": "Equity"
+},
+{
+"s": "SVATANTRA",
+"n": "Svatantra Microfin Limited",
+"open": "2026-12-16",
+"close": "2026-12-18",
+"band": "Rs.104 to Rs.110",
+"seg": "Equity"
+}
+],
+"up": [
+{
+"s": "APPLCONTNR",
+"n": "APPL Containers Limited",
+"open": "2026-12-17",
+"close": "2026-12-21",
+"band": "Rs.774 to Rs.819",
+"seg": "Mainboard"
+},
+{
+"s": "CARLINDIA",
+"n": "Carlsberg India Limited",
+"open": "2026-12-17",
+"close": "2026-12-21",
+"band": "Rs.404 to Rs.425",
+"seg": "Mainboard"
+},
+{
+"s": "HOTELPOLO",
+"n": "Hotel Polo Towers Limited",
+"open": "2026-12-17",
+"close": "2026-12-21",
+"band": "Rs.255 to Rs.268",
+"seg": "Mainboard"
+},
+{
+"s": "UJINPHARMA",
+"n": "Ujin Pharma Limited",
+"open": "2026-12-17",
+"close": "2026-12-21",
+"band": "Rs.145 to Rs.153",
+"seg": "Mainboard"
+}
+]
+}
