@@ -1,0 +1,52 @@
+name: Scanner
+on:
+  schedule:
+    - cron: "20,50 3-10 * * 1-5"   # live scan every 30 min, 08:50-16:20 IST (script skips outside 09:15-15:35)
+    - cron: "15 11 * * 1-5"        # evening scan 16:45 IST
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Which scan? evening (daily + IPO) or live"
+        default: "evening"
+        type: choice
+        options: [evening, live]
+concurrency:
+  group: scanner
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Unpack uploaded zip (only if it is there)
+        run: |
+          if [ -f Scanner_Phase1.zip ]; then unzip -o -q Scanner_Phase1.zip -x '.github/*' && git rm -q Scanner_Phase1.zip && echo "unpacked"; fi
+      - name: Evening scan (F&O daily, sectors, log, IPO)
+        if: github.event.schedule == '15 11 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.job == 'evening')
+        env:
+          DHAN_TOKEN: ${{ secrets.DHAN_TOKEN }}
+          DHAN_CLIENT_ID: ${{ secrets.DHAN_CLIENT_ID }}
+        run: |
+          python scanner/daily.py
+          python scanner/ipo.py
+      - name: Live scan
+        if: github.event.schedule == '20,50 3-10 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.job == 'live')
+        env:
+          DHAN_TOKEN: ${{ secrets.DHAN_TOKEN }}
+          DHAN_CLIENT_ID: ${{ secrets.DHAN_CLIENT_ID }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python scanner/live.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "vcp-bot"
+          git config user.email "vcp-bot@users.noreply.github.com"
+          git add -A scanner docs || true
+          git diff --cached --quiet || (git commit -m "Scanner update" && git pull --rebase && git push)
